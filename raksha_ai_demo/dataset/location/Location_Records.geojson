@@ -1,0 +1,4751 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.313591,
+     13.129136
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0001",
+    "Location_Name": "Royapuram Lodge",
+    "Address": "109, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.169315,
+     9.906372
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0002",
+    "Location_Name": "Villapuram Lodge",
+    "Address": "183, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.758458,
+     8.70771
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0003",
+    "Location_Name": "Town Lodge",
+    "Address": "96, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Town PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.688509,
+     10.76297
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0004",
+    "Location_Name": "Srirangam Lodge",
+    "Address": "64, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.118022,
+     11.637311
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0005",
+    "Location_Name": "Shevapet Lodge",
+    "Address": "142, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.708623,
+     10.789041
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0006",
+    "Location_Name": "Srirangam Junction",
+    "Address": "172, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.163336,
+     11.687208
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0007",
+    "Location_Name": "Hasthampatti Bus Stand",
+    "Address": "222, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.291267,
+     13.076884
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0008",
+    "Location_Name": "Anna Nagar Market",
+    "Address": "190, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.314009,
+     13.069165
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0009",
+    "Location_Name": "T Nagar Colony",
+    "Address": "79, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.313688,
+     13.048155
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0010",
+    "Location_Name": "Velachery Lodge",
+    "Address": "192, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.127367,
+     9.963814
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0011",
+    "Location_Name": "KK Nagar Bus Stand",
+    "Address": "107, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.747132,
+     8.731814
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0012",
+    "Location_Name": "Melapalayam Junction",
+    "Address": "172, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.245428,
+     13.035803
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0013",
+    "Location_Name": "Guindy Colony",
+    "Address": "194, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.256919,
+     13.076052
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0014",
+    "Location_Name": "Velachery Bus Stand",
+    "Address": "28, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.273792,
+     13.080026
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0015",
+    "Location_Name": "Guindy Lodge",
+    "Address": "95, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.264747,
+     13.07964
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0016",
+    "Location_Name": "Tambaram Lodge",
+    "Address": "73, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.316711,
+     13.038723
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0017",
+    "Location_Name": "Anna Nagar Lodge",
+    "Address": "159, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251109,
+     13.07957
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0018",
+    "Location_Name": "Anna Nagar Bus Stand",
+    "Address": "32, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.254031,
+     13.067496
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0019",
+    "Location_Name": "Velachery Colony",
+    "Address": "121, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.910165,
+     11.044354
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0020",
+    "Location_Name": "Singanallur Market",
+    "Address": "220, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.930863,
+     10.985813
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0021",
+    "Location_Name": "Peelamedu Market",
+    "Address": "163, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.711235,
+     8.675568
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0022",
+    "Location_Name": "Melapalayam Industrial Estate",
+    "Address": "105, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.222186,
+     13.035278
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0023",
+    "Location_Name": "Tambaram Industrial Estate",
+    "Address": "222, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.965841,
+     11.06364
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0024",
+    "Location_Name": "Singanallur Industrial Estate",
+    "Address": "14, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.273958,
+     13.045619
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0025",
+    "Location_Name": "Guindy Bus Stand",
+    "Address": "45, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.782688,
+     8.739345
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0026",
+    "Location_Name": "Town Bus Stand",
+    "Address": "119, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Town PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.728577,
+     10.823396
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0027",
+    "Location_Name": "Srirangam Industrial Estate",
+    "Address": "180, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.739289,
+     10.750759
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0028",
+    "Location_Name": "Woraiyur Lodge",
+    "Address": "240, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.13333,
+     11.652988
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0029",
+    "Location_Name": "Hasthampatti Colony",
+    "Address": "163, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.90928,
+     11.044931
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0030",
+    "Location_Name": "RS Puram Lodge",
+    "Address": "174, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.922266,
+     10.982102
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0031",
+    "Location_Name": "Gandhipuram Colony",
+    "Address": "133, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.944435,
+     10.99566
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0032",
+    "Location_Name": "RS Puram Junction",
+    "Address": "142, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.802369,
+     8.701582
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0033",
+    "Location_Name": "Town Bus Stand",
+    "Address": "135, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Town PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.136726,
+     9.883874
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0034",
+    "Location_Name": "Anna Nagar Lodge",
+    "Address": "84, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.959916,
+     11.036838
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0035",
+    "Location_Name": "Gandhipuram Bus Stand",
+    "Address": "89, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.280492,
+     13.06459
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0036",
+    "Location_Name": "T Nagar Industrial Estate",
+    "Address": "148, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.941018,
+     11.040077
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0037",
+    "Location_Name": "Singanallur Bus Stand",
+    "Address": "44, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.254759,
+     13.116567
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0038",
+    "Location_Name": "Tambaram Bus Stand",
+    "Address": "60, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.125873,
+     10.753958
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0039",
+    "Location_Name": "Karanthai Lodge",
+    "Address": "134, Karanthai Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Karanthai PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.100083,
+     9.889118
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0040",
+    "Location_Name": "Anna Nagar Industrial Estate",
+    "Address": "128, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.906245,
+     11.009755
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0041",
+    "Location_Name": "RS Puram Bus Stand",
+    "Address": "152, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.745094,
+     8.683413
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0042",
+    "Location_Name": "Palayamkottai Bus Stand",
+    "Address": "35, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.993813,
+     11.030163
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0043",
+    "Location_Name": "Singanallur Bus Stand",
+    "Address": "20, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.26471,
+     13.097702
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0044",
+    "Location_Name": "Royapuram Colony",
+    "Address": "157, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.244564,
+     13.128043
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0045",
+    "Location_Name": "Guindy Bus Stand",
+    "Address": "187, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.106627,
+     9.899458
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0046",
+    "Location_Name": "Thirunagar Industrial Estate",
+    "Address": "160, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.16796,
+     12.96171
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0047",
+    "Location_Name": "Sathuvachari Market",
+    "Address": "8, Sathuvachari Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Sathuvachari PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.274069,
+     13.056815
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0048",
+    "Location_Name": "Tambaram Market",
+    "Address": "169, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.188885,
+     11.683656
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0049",
+    "Location_Name": "Fairlands Industrial Estate",
+    "Address": "144, Fairlands Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Fairlands PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.708713,
+     10.833057
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0050",
+    "Location_Name": "Thillai Nagar Lodge",
+    "Address": "185, Thillai Nagar Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Thillai Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.252675,
+     13.092205
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0051",
+    "Location_Name": "Guindy Market",
+    "Address": "214, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.945494,
+     11.013222
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0052",
+    "Location_Name": "Peelamedu Junction",
+    "Address": "211, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.274164,
+     13.054936
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0053",
+    "Location_Name": "Anna Nagar Industrial Estate",
+    "Address": "183, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.086698,
+     9.934169
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0054",
+    "Location_Name": "Villapuram Industrial Estate",
+    "Address": "6, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.979107,
+     10.993631
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0055",
+    "Location_Name": "Peelamedu Bus Stand",
+    "Address": "160, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.261934,
+     13.042964
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0056",
+    "Location_Name": "Guindy Industrial Estate",
+    "Address": "5, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.800231,
+     8.668757
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0057",
+    "Location_Name": "Palayamkottai Lodge",
+    "Address": "189, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.727009,
+     8.738267
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0058",
+    "Location_Name": "Town Colony",
+    "Address": "4, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Town PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.13118,
+     12.917374
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0059",
+    "Location_Name": "Sathuvachari Lodge",
+    "Address": "206, Sathuvachari Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Sathuvachari PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.995812,
+     11.028752
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0060",
+    "Location_Name": "RS Puram Colony",
+    "Address": "73, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.733846,
+     10.792289
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0061",
+    "Location_Name": "Srirangam Industrial Estate",
+    "Address": "53, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.297449,
+     13.090965
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0062",
+    "Location_Name": "Royapuram Market",
+    "Address": "204, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.221419,
+     13.044483
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0063",
+    "Location_Name": "Tambaram Lodge",
+    "Address": "134, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.925971,
+     11.010697
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0064",
+    "Location_Name": "RS Puram Industrial Estate",
+    "Address": "127, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.227455,
+     13.044327
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0065",
+    "Location_Name": "Royapuram Colony",
+    "Address": "124, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.135372,
+     11.664548
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0066",
+    "Location_Name": "Hasthampatti Lodge",
+    "Address": "9, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.161453,
+     10.785749
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0067",
+    "Location_Name": "MC Road Industrial Estate",
+    "Address": "131, MC Road Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "MC Road PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.264886,
+     13.113171
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0068",
+    "Location_Name": "Velachery Lodge",
+    "Address": "59, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.978511,
+     11.03832
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0069",
+    "Location_Name": "Peelamedu Junction",
+    "Address": "33, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.117327,
+     9.953548
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0070",
+    "Location_Name": "KK Nagar Colony",
+    "Address": "149, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.269691,
+     13.07156
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0071",
+    "Location_Name": "Royapuram Industrial Estate",
+    "Address": "215, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.277014,
+     13.093541
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0072",
+    "Location_Name": "Velachery Industrial Estate",
+    "Address": "83, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.262352,
+     13.114414
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0073",
+    "Location_Name": "Anna Nagar Junction",
+    "Address": "226, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.724207,
+     10.83973
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0074",
+    "Location_Name": "Woraiyur Lodge",
+    "Address": "187, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.097015,
+     12.964078
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0075",
+    "Location_Name": "Katpadi Bus Stand",
+    "Address": "233, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.266068,
+     13.035191
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0076",
+    "Location_Name": "Velachery Junction",
+    "Address": "116, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.226206,
+     13.051184
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0077",
+    "Location_Name": "Royapuram Market",
+    "Address": "13, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.685477,
+     10.81952
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0078",
+    "Location_Name": "Thillai Nagar Junction",
+    "Address": "66, Thillai Nagar Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Thillai Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.289405,
+     13.125934
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0079",
+    "Location_Name": "Tambaram Colony",
+    "Address": "80, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.115924,
+     9.910344
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0080",
+    "Location_Name": "KK Nagar Bus Stand",
+    "Address": "29, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.109227,
+     9.945422
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0081",
+    "Location_Name": "KK Nagar Market",
+    "Address": "111, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.994792,
+     10.974623
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0082",
+    "Location_Name": "Peelamedu Bus Stand",
+    "Address": "133, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.166561,
+     11.65228
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0083",
+    "Location_Name": "Shevapet Lodge",
+    "Address": "60, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.1721,
+     12.963217
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0084",
+    "Location_Name": "Gandhi Nagar Lodge",
+    "Address": "206, Gandhi Nagar Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Gandhi Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.10881,
+     9.905087
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0085",
+    "Location_Name": "Anna Nagar Industrial Estate",
+    "Address": "49, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.133019,
+     9.954305
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0086",
+    "Location_Name": "KK Nagar Market",
+    "Address": "26, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.129599,
+     12.888566
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0087",
+    "Location_Name": "Katpadi Bus Stand",
+    "Address": "229, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.239195,
+     13.103013
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0088",
+    "Location_Name": "Velachery Market",
+    "Address": "224, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.150143,
+     11.711257
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0089",
+    "Location_Name": "Fairlands Junction",
+    "Address": "107, Fairlands Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Fairlands PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.90828,
+     10.978488
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0090",
+    "Location_Name": "RS Puram Industrial Estate",
+    "Address": "142, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.930275,
+     11.035584
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0091",
+    "Location_Name": "RS Puram Bus Stand",
+    "Address": "233, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.169257,
+     10.739876
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0092",
+    "Location_Name": "Karanthai Industrial Estate",
+    "Address": "78, Karanthai Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Karanthai PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.139967,
+     11.673238
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0093",
+    "Location_Name": "Hasthampatti Junction",
+    "Address": "179, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.164397,
+     10.813482
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0094",
+    "Location_Name": "Medical College Rd Bus Stand",
+    "Address": "72, Medical College Rd Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Medical College Rd PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.977372,
+     10.980249
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0095",
+    "Location_Name": "RS Puram Bus Stand",
+    "Address": "111, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.694903,
+     10.840123
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0096",
+    "Location_Name": "Woraiyur Colony",
+    "Address": "77, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.115192,
+     11.625656
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0097",
+    "Location_Name": "Fairlands Bus Stand",
+    "Address": "62, Fairlands Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Fairlands PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.162551,
+     9.971275
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0098",
+    "Location_Name": "Anna Nagar Colony",
+    "Address": "233, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.131316,
+     10.808858
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0099",
+    "Location_Name": "Medical College Rd Colony",
+    "Address": "4, Medical College Rd Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Medical College Rd PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.119099,
+     9.92372
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0100",
+    "Location_Name": "Thirunagar Industrial Estate",
+    "Address": "144, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.989954,
+     11.05709
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0101",
+    "Location_Name": "RS Puram Market",
+    "Address": "176, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.265652,
+     13.034663
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0102",
+    "Location_Name": "Velachery Bus Stand",
+    "Address": "121, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.762898,
+     8.686569
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0103",
+    "Location_Name": "Melapalayam Colony",
+    "Address": "159, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.140258,
+     11.708674
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0104",
+    "Location_Name": "Shevapet Industrial Estate",
+    "Address": "93, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.125098,
+     10.742995
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0105",
+    "Location_Name": "Medical College Rd Colony",
+    "Address": "188, Medical College Rd Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Medical College Rd PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.258431,
+     13.066482
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0106",
+    "Location_Name": "Royapuram Bus Stand",
+    "Address": "231, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.193979,
+     11.623403
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0107",
+    "Location_Name": "Hasthampatti Bus Stand",
+    "Address": "66, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.276215,
+     13.128835
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0108",
+    "Location_Name": "T Nagar Lodge",
+    "Address": "109, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.221414,
+     13.093303
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0109",
+    "Location_Name": "Velachery Industrial Estate",
+    "Address": "181, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.226984,
+     13.065622
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0110",
+    "Location_Name": "T Nagar Market",
+    "Address": "43, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.94009,
+     10.997667
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0111",
+    "Location_Name": "RS Puram Market",
+    "Address": "121, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.720791,
+     10.821449
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0112",
+    "Location_Name": "Woraiyur Market",
+    "Address": "95, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.147035,
+     12.889879
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0113",
+    "Location_Name": "Katpadi Market",
+    "Address": "114, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.772585,
+     8.71388
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0114",
+    "Location_Name": "Melapalayam Industrial Estate",
+    "Address": "3, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.993724,
+     11.05783
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0115",
+    "Location_Name": "RS Puram Lodge",
+    "Address": "85, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.099444,
+     11.635967
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0116",
+    "Location_Name": "Hasthampatti Junction",
+    "Address": "46, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.119243,
+     11.678359
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0117",
+    "Location_Name": "Hasthampatti Bus Stand",
+    "Address": "131, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.296732,
+     13.106193
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0118",
+    "Location_Name": "Velachery Lodge",
+    "Address": "157, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.109433,
+     11.63294
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0119",
+    "Location_Name": "Fairlands Market",
+    "Address": "96, Fairlands Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Fairlands PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.104633,
+     9.954596
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0120",
+    "Location_Name": "Anna Nagar Industrial Estate",
+    "Address": "157, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.166222,
+     12.960789
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0121",
+    "Location_Name": "Sathuvachari Market",
+    "Address": "209, Sathuvachari Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Sathuvachari PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.724974,
+     10.840495
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0122",
+    "Location_Name": "Srirangam Bus Stand",
+    "Address": "124, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.938736,
+     11.007478
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0123",
+    "Location_Name": "Gandhipuram Industrial Estate",
+    "Address": "141, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.243576,
+     13.125081
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0124",
+    "Location_Name": "Royapuram Industrial Estate",
+    "Address": "226, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.949736,
+     11.032428
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0125",
+    "Location_Name": "Peelamedu Colony",
+    "Address": "113, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.238819,
+     13.082933
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0126",
+    "Location_Name": "Tambaram Industrial Estate",
+    "Address": "187, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.690838,
+     10.814629
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0127",
+    "Location_Name": "Srirangam Junction",
+    "Address": "93, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.000005,
+     11.030762
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0128",
+    "Location_Name": "RS Puram Junction",
+    "Address": "11, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.107334,
+     12.870874
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0129",
+    "Location_Name": "Katpadi Industrial Estate",
+    "Address": "240, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.73684,
+     10.793747
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0130",
+    "Location_Name": "Thillai Nagar Lodge",
+    "Address": "127, Thillai Nagar Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Thillai Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.990461,
+     11.027119
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0131",
+    "Location_Name": "Gandhipuram Colony",
+    "Address": "93, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.098884,
+     9.88832
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0132",
+    "Location_Name": "Thirunagar Bus Stand",
+    "Address": "202, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.111566,
+     12.951806
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0133",
+    "Location_Name": "Gandhi Nagar Colony",
+    "Address": "40, Gandhi Nagar Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhi Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.30305,
+     13.099106
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0134",
+    "Location_Name": "Royapuram Market",
+    "Address": "83, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.005083,
+     11.062716
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0135",
+    "Location_Name": "Peelamedu Junction",
+    "Address": "44, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.687454,
+     10.762196
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0136",
+    "Location_Name": "Woraiyur Colony",
+    "Address": "231, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.176136,
+     10.79779
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0137",
+    "Location_Name": "Medical College Rd Junction",
+    "Address": "184, Medical College Rd Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Medical College Rd PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.165046,
+     12.888901
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0138",
+    "Location_Name": "Gandhi Nagar Colony",
+    "Address": "8, Gandhi Nagar Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhi Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.191149,
+     11.682927
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0139",
+    "Location_Name": "Hasthampatti Bus Stand",
+    "Address": "43, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.083983,
+     9.965187
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0140",
+    "Location_Name": "Villapuram Market",
+    "Address": "86, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.905864,
+     11.032825
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0141",
+    "Location_Name": "Gandhipuram Bus Stand",
+    "Address": "91, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.717405,
+     8.762517
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0142",
+    "Location_Name": "Palayamkottai Junction",
+    "Address": "213, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.134313,
+     9.966816
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0143",
+    "Location_Name": "Thirunagar Bus Stand",
+    "Address": "18, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.712236,
+     10.747978
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0144",
+    "Location_Name": "Srirangam Market",
+    "Address": "74, Srirangam Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Srirangam PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.93406,
+     11.010656
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0145",
+    "Location_Name": "Gandhipuram Colony",
+    "Address": "33, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.120894,
+     12.951957
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0146",
+    "Location_Name": "Katpadi Colony",
+    "Address": "72, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.952444,
+     11.010791
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0147",
+    "Location_Name": "Singanallur Bus Stand",
+    "Address": "5, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.782961,
+     8.678907
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0148",
+    "Location_Name": "Palayamkottai Industrial Estate",
+    "Address": "186, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.086477,
+     9.920607
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0149",
+    "Location_Name": "Villapuram Market",
+    "Address": "225, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.110163,
+     10.785664
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0150",
+    "Location_Name": "Karanthai Junction",
+    "Address": "71, Karanthai Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Karanthai PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.120591,
+     11.677029
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0151",
+    "Location_Name": "Shevapet Colony",
+    "Address": "163, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.244186,
+     13.0739
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0152",
+    "Location_Name": "Velachery Bus Stand",
+    "Address": "154, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.174397,
+     12.92067
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0153",
+    "Location_Name": "Katpadi Industrial Estate",
+    "Address": "213, Katpadi Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Katpadi PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.320274,
+     13.044458
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0154",
+    "Location_Name": "Velachery Colony",
+    "Address": "76, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.140935,
+     9.95856
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0155",
+    "Location_Name": "Villapuram Market",
+    "Address": "163, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.15438,
+     9.917157
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0156",
+    "Location_Name": "Villapuram Market",
+    "Address": "22, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.272403,
+     13.124892
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0157",
+    "Location_Name": "Velachery Junction",
+    "Address": "9, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.083946,
+     9.954486
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0158",
+    "Location_Name": "KK Nagar Colony",
+    "Address": "80, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.099994,
+     9.879625
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0159",
+    "Location_Name": "Villapuram Bus Stand",
+    "Address": "49, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.29389,
+     13.043868
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0160",
+    "Location_Name": "Guindy Colony",
+    "Address": "153, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.221957,
+     13.125687
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0161",
+    "Location_Name": "Royapuram Bus Stand",
+    "Address": "122, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.231264,
+     13.069017
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0162",
+    "Location_Name": "Anna Nagar Junction",
+    "Address": "198, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.974167,
+     11.012719
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0163",
+    "Location_Name": "RS Puram Lodge",
+    "Address": "119, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.975172,
+     10.999803
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0164",
+    "Location_Name": "RS Puram Junction",
+    "Address": "25, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.920602,
+     11.042932
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0165",
+    "Location_Name": "Peelamedu Lodge",
+    "Address": "10, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.236144,
+     13.100028
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0166",
+    "Location_Name": "Velachery Industrial Estate",
+    "Address": "113, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.992823,
+     11.017659
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0167",
+    "Location_Name": "Peelamedu Junction",
+    "Address": "185, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.268905,
+     13.119778
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0168",
+    "Location_Name": "Velachery Industrial Estate",
+    "Address": "44, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.115732,
+     9.91085
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0169",
+    "Location_Name": "KK Nagar Industrial Estate",
+    "Address": "51, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.274473,
+     13.117361
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0170",
+    "Location_Name": "Anna Nagar Lodge",
+    "Address": "137, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.238443,
+     13.104438
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0171",
+    "Location_Name": "T Nagar Market",
+    "Address": "177, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.267127,
+     13.090827
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0172",
+    "Location_Name": "T Nagar Lodge",
+    "Address": "195, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.07076,
+     9.905196
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0173",
+    "Location_Name": "Villapuram Lodge",
+    "Address": "125, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.118128,
+     9.908064
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0174",
+    "Location_Name": "Anna Nagar Industrial Estate",
+    "Address": "46, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.310037,
+     13.033352
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0175",
+    "Location_Name": "Tambaram Market",
+    "Address": "125, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.72988,
+     8.674771
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0176",
+    "Location_Name": "Palayamkottai Market",
+    "Address": "200, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.720959,
+     10.756294
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0177",
+    "Location_Name": "Woraiyur Market",
+    "Address": "219, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.781221,
+     8.699293
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0178",
+    "Location_Name": "Melapalayam Junction",
+    "Address": "187, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.240921,
+     13.114553
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0179",
+    "Location_Name": "Velachery Junction",
+    "Address": "5, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.097196,
+     9.91921
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0180",
+    "Location_Name": "Villapuram Lodge",
+    "Address": "129, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.12359,
+     9.909469
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0181",
+    "Location_Name": "KK Nagar Colony",
+    "Address": "164, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.112323,
+     10.745801
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0182",
+    "Location_Name": "Medical College Rd Market",
+    "Address": "144, Medical College Rd Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Medical College Rd PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.729427,
+     10.81777
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0183",
+    "Location_Name": "Woraiyur Junction",
+    "Address": "232, Woraiyur Main Road",
+    "City": "Tiruchirappalli",
+    "District": "Tiruchirappalli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Woraiyur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.112533,
+     9.939424
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0184",
+    "Location_Name": "KK Nagar Market",
+    "Address": "31, KK Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "KK Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.912511,
+     11.000175
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0185",
+    "Location_Name": "Singanallur Junction",
+    "Address": "148, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.134372,
+     10.818776
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0186",
+    "Location_Name": "Karanthai Industrial Estate",
+    "Address": "111, Karanthai Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Karanthai PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.070435,
+     9.932674
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0187",
+    "Location_Name": "Anna Nagar Colony",
+    "Address": "103, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.764144,
+     8.740893
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0188",
+    "Location_Name": "Town Industrial Estate",
+    "Address": "52, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Town PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.102927,
+     11.649152
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0189",
+    "Location_Name": "Fairlands Market",
+    "Address": "139, Fairlands Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Fairlands PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.223242,
+     13.127501
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0190",
+    "Location_Name": "Velachery Colony",
+    "Address": "214, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.96363,
+     11.01747
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0191",
+    "Location_Name": "Gandhipuram Colony",
+    "Address": "45, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.16429,
+     9.926074
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0192",
+    "Location_Name": "Thirunagar Bus Stand",
+    "Address": "66, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.121469,
+     12.930858
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0193",
+    "Location_Name": "Gandhi Nagar Colony",
+    "Address": "167, Gandhi Nagar Main Road",
+    "City": "Vellore",
+    "District": "Vellore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Gandhi Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.909699,
+     11.013781
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0194",
+    "Location_Name": "RS Puram Market",
+    "Address": "178, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.313195,
+     13.069207
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0195",
+    "Location_Name": "Guindy Industrial Estate",
+    "Address": "47, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.187358,
+     11.701503
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0196",
+    "Location_Name": "Hasthampatti Colony",
+    "Address": "189, Hasthampatti Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Hasthampatti PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.123473,
+     9.960814
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0197",
+    "Location_Name": "Anna Nagar Bus Stand",
+    "Address": "107, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.990997,
+     11.041672
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0198",
+    "Location_Name": "Gandhipuram Bus Stand",
+    "Address": "127, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.160803,
+     10.762067
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0199",
+    "Location_Name": "Karanthai Market",
+    "Address": "58, Karanthai Main Road",
+    "City": "Thanjavur",
+    "District": "Thanjavur",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Karanthai PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.163262,
+     9.933137
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0200",
+    "Location_Name": "Thirunagar Industrial Estate",
+    "Address": "38, Thirunagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Thirunagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.963009,
+     10.999053
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0201",
+    "Location_Name": "RS Puram Market",
+    "Address": "102, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.939898,
+     10.985432
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0202",
+    "Location_Name": "Peelamedu Junction",
+    "Address": "229, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.318209,
+     13.042158
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0203",
+    "Location_Name": "Tambaram Lodge",
+    "Address": "33, Tambaram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Tambaram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.147391,
+     9.943257
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0204",
+    "Location_Name": "Villapuram Market",
+    "Address": "216, Villapuram Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Villapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.16404,
+     11.630175
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0205",
+    "Location_Name": "Shevapet Market",
+    "Address": "96, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.167001,
+     9.965296
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0206",
+    "Location_Name": "Anna Nagar Junction",
+    "Address": "100, Anna Nagar Main Road",
+    "City": "Madurai",
+    "District": "Madurai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.226622,
+     13.128628
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0207",
+    "Location_Name": "Guindy Lodge",
+    "Address": "153, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.746844,
+     8.677944
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0208",
+    "Location_Name": "Palayamkottai Market",
+    "Address": "71, Palayamkottai Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Palayamkottai PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.267811,
+     13.095555
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0209",
+    "Location_Name": "Royapuram Colony",
+    "Address": "198, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.246245,
+     13.116498
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0210",
+    "Location_Name": "Anna Nagar Colony",
+    "Address": "98, Anna Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Anna Nagar PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.182936,
+     11.650555
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0211",
+    "Location_Name": "Shevapet Lodge",
+    "Address": "222, Shevapet Main Road",
+    "City": "Salem",
+    "District": "Salem",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Shevapet PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.79033,
+     8.705865
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0212",
+    "Location_Name": "Town Lodge",
+    "Address": "85, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Town PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.277262,
+     13.093364
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0213",
+    "Location_Name": "Guindy Bus Stand",
+    "Address": "144, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.94053,
+     11.041231
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0214",
+    "Location_Name": "Singanallur Bus Stand",
+    "Address": "184, Singanallur Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Singanallur PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.98599,
+     11.058867
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0215",
+    "Location_Name": "Peelamedu Colony",
+    "Address": "75, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Residence",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.236759,
+     13.109561
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0216",
+    "Location_Name": "Guindy Industrial Estate",
+    "Address": "68, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Industrial",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.23083,
+     13.115568
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0217",
+    "Location_Name": "Guindy Market",
+    "Address": "82, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.722622,
+     8.700046
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0218",
+    "Location_Name": "Melapalayam Bus Stand",
+    "Address": "230, Melapalayam Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Transport Hub",
+    "Police_Station": "Melapalayam PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.965597,
+     10.975854
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0219",
+    "Location_Name": "Gandhipuram Market",
+    "Address": "24, Gandhipuram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "Gandhipuram PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.938184,
+     11.063875
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0220",
+    "Location_Name": "Peelamedu Lodge",
+    "Address": "146, Peelamedu Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Peelamedu PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.242297,
+     13.09749
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0221",
+    "Location_Name": "T Nagar Market",
+    "Address": "113, T Nagar Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Commercial",
+    "Police_Station": "T Nagar PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.79556,
+     8.726626
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0222",
+    "Location_Name": "Town Lodge",
+    "Address": "103, Town Main Road",
+    "City": "Tirunelveli",
+    "District": "Tirunelveli",
+    "State": "Tamil Nadu",
+    "Location_Type": "Lodging",
+    "Police_Station": "Town PS",
+    "Risk_Level": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.976043,
+     11.049545
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0223",
+    "Location_Name": "RS Puram Junction",
+    "Address": "221, RS Puram Main Road",
+    "City": "Coimbatore",
+    "District": "Coimbatore",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "RS Puram PS",
+    "Risk_Level": "Medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.288866,
+     13.071885
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0224",
+    "Location_Name": "Royapuram Junction",
+    "Address": "27, Royapuram Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Royapuram PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.298857,
+     13.129209
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0225",
+    "Location_Name": "Velachery Junction",
+    "Address": "2, Velachery Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Velachery PS",
+    "Risk_Level": "Low"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.230468,
+     13.048834
+    ]
+   },
+   "properties": {
+    "Location_ID": "L0226",
+    "Location_Name": "Guindy Junction",
+    "Address": "165, Guindy Main Road",
+    "City": "Chennai",
+    "District": "Chennai",
+    "State": "Tamil Nadu",
+    "Location_Type": "Public Place",
+    "Police_Station": "Guindy PS",
+    "Risk_Level": "Low"
+   }
+  }
+ ]
+}

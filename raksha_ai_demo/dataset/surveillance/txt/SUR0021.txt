@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0021  Case: 
+Subject: P0136  Date: 2026-04-25 15:28
+Location: L0182  Officer: OFF001  Source: Field Officer
+Confidence: High  Status: Unverified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

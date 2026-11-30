@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RAKSHA AI - Case Pipeline</title>
+<!-- vis-network: a free graph-drawing library loaded straight from a CDN,
+     no installation needed. This is ONLY for visualizing the graph -
+     it has nothing to do with your actual pipeline logic. -->
+<script src="https://unpkg.com/vis-network@9.1.2/standalone/umd/vis-network.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; margin: 0; background: #f4f5f7; color: #222; }
+  header { background: #12213b; color: white; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+  header h1 { margin: 0; font-size: 20px; }
+  header p { margin: 4px 0 0; font-size: 13px; color: #b7c2d6; }
+  .header-stats { display: flex; gap: 22px; }
+  .header-stats .stat { text-align: center; }
+  .header-stats .num { font-size: 20px; font-weight: bold; display: block; }
+  .header-stats .lbl { font-size: 11px; color: #b7c2d6; }
+  #backend-badge { font-size: 11px; padding: 3px 9px; border-radius: 10px; margin-left: 10px; }
+  #backend-badge.neo4j { background: #1a6b1a; color: #d7f0d7; }
+  #backend-badge.in_memory_fallback { background: #9a6300; color: #fdeecb; }
+
+  .layout { display: flex; height: calc(100vh - 74px); }
+
+  /* ---- Sidebar: case list ---- */
+  #sidebar { width: 300px; background: white; border-right: 1px solid #ddd; display: flex; flex-direction: column; }
+  #sidebar .sidebar-head { padding: 14px; border-bottom: 1px solid #eee; }
+  #sidebar .sidebar-head input { width: 100%; padding: 7px; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 8px; }
+  #case-list { flex: 1; overflow-y: auto; }
+  .case-item { padding: 10px 14px; border-bottom: 1px solid #f0f0f0; cursor: pointer; font-size: 13px; }
+  .case-item:hover { background: #f4f7ff; }
+  .case-item.active { background: #e5ecfc; border-left: 3px solid #12213b; }
+  .case-item .cid { font-weight: bold; color: #12213b; }
+  .case-item .ctitle { color: #444; margin-top: 2px; }
+  .case-item .cmeta { color: #888; font-size: 11px; margin-top: 3px; }
+
+  /* ---- Main content ---- */
+  #main { flex: 1; overflow-y: auto; padding: 20px; }
+  .card { background: white; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  button { background: #12213b; color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+  button:hover { background: #1c3157; }
+  button.secondary { background: #eee; color: #222; }
+  button.secondary:hover { background: #ddd; }
+  input, textarea, select { width: 100%; padding: 8px; margin: 6px 0 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+  #graph { height: 440px; border: 1px solid #ddd; border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; font-size: 13px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+  .badge.known { background: #d7f0d7; color: #1a6b1a; }
+  .badge.review { background: #fdeecb; color: #9a6300; }
+  .badge.new { background: #dbe6fb; color: #234a9e; }
+  .badge.link { background: #fde2e2; color: #a12a2a; }
+  pre { white-space: pre-wrap; font-size: 12px; background: #f7f7f7; padding: 10px; border-radius: 6px; }
+
+  .tabs { display: flex; background: white; border-bottom: 1px solid #ddd; border-radius: 8px 8px 0 0; overflow: hidden; margin-bottom: 0; flex-wrap: wrap; }
+  .tab { padding: 12px 18px; cursor: pointer; border-bottom: 3px solid transparent; font-size: 14px; }
+  .tab.active { border-bottom-color: #12213b; font-weight: bold; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .case-header { display: flex; justify-content: space-between; align-items: flex-start; }
+  .case-header h2 { margin: 0 0 4px; font-size: 18px; }
+  .case-header .status-pill { background: #eef1f8; color: #333; padding: 3px 10px; border-radius: 10px; font-size: 12px; }
+  .empty-state { text-align: center; padding: 60px 20px; color: #888; }
+
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: none; align-items: center; justify-content: center; z-index: 50; }
+  .modal-overlay.active { display: flex; }
+  .modal { background: white; border-radius: 10px; padding: 22px; width: 420px; max-width: 90vw; max-height: 85vh; overflow-y: auto; }
+  .modal h3 { margin-top: 0; }
+  .modal .modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 6px; }
+
+  .cross-link-row { border-left: 3px solid #f5a623; padding: 8px 12px; margin-bottom: 8px; background: #fffaf0; border-radius: 4px; font-size: 13px; }
+  .cross-link-row b { color: #12213b; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>RAKSHA AI — Case Pipeline (dataset_v2) <span id="backend-badge"></span></h1>
+    <p>Each case below has its own isolated knowledge graph. Cross-case connections are shown explicitly, never merged.</p>
+  </div>
+  <div class="header-stats" id="header-stats"></div>
+</header>
+
+<div class="layout">
+  <!-- SIDEBAR: case list + create -->
+  <div id="sidebar">
+    <div class="sidebar-head">
+      <input id="case-search" placeholder="Search cases (id, title, station)..." oninput="renderCaseList()">
+      <button style="width:100%" onclick="openNewCaseModal()">+ Create New Case</button>
+    </div>
+    <div id="case-list"></div>
+  </div>
+
+  <!-- MAIN -->
+  <div id="main">
+    <div id="no-case-selected" class="empty-state">
+      <h3>Select a case on the left, or create a new one</h3>
+      <p>Every case gets its own knowledge graph — nothing here is ever merged across cases.</p>
+    </div>
+
+    <div id="case-view" style="display:none;">
+      <div class="card case-header">
+        <div>
+          <h2 id="cv-title"></h2>
+          <div style="color:#666; font-size:13px;" id="cv-meta"></div>
+        </div>
+        <div style="text-align:right;">
+          <span class="status-pill" id="cv-status"></span>
+          <div style="margin-top:8px;">
+            <button class="secondary" onclick="rebuildCase()">↻ Re-run pipeline</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <div class="tab active" data-tab="graph" onclick="showCaseTab('graph')">Knowledge Graph</div>
+        <div class="tab" data-tab="review" onclick="showCaseTab('review')">Review Queue</div>
+        <div class="tab" data-tab="evidence" onclick="showCaseTab('evidence')">Add Evidence</div>
+        <div class="tab" data-tab="lookup" onclick="showCaseTab('lookup')">Suspect Lookup</div>
+        <div class="tab" data-tab="crosslinks" onclick="showCaseTab('crosslinks')">Cross-Case Links <span id="cv-link-count"></span></div>
+        <div class="tab" data-tab="summary" onclick="showCaseTab('summary')">AI Summary</div>
+      </div>
+
+      <div class="card" style="border-radius: 0 0 8px 8px; margin-top:0;">
+        <div id="panel-graph" class="panel active">
+          <p style="color:#666; font-size:13px;">Blue = person. Orange = evidence record (FIR / CDR / financial / surveillance / social).</p>
+          <div id="graph"></div>
+        </div>
+
+        <div id="panel-review" class="panel">
+          <p style="color:#666; font-size:13px;">Name matches the system found LIKELY but not CONFIDENT enough to auto-merge — human-in-the-loop by design.</p>
+          <table id="review-table">
+            <thead><tr><th>Candidate name</th><th>Possible match</th><th>Confidence</th><th>Why</th><th>Source</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <div id="review-empty" class="empty-state" style="display:none; padding: 24px;">Nothing flagged for review in this case right now.</div>
+        </div>
+
+        <div id="panel-evidence" class="panel">
+          <p style="color:#666; font-size:13px;">Add a new file/detail to this case. Every submission — typed or uploaded — goes through <b>preprocessing</b> (cleaning, normalizing names/phones/vehicles) before extraction → entity resolution → graph update, and cross-case links are re-checked automatically.</p>
+
+          <div style="border:1px dashed #ccc; border-radius:8px; padding:14px; margin-bottom:18px; background:#fafbff;">
+            <b>Upload a file</b> — .txt, .pdf, .docx, .csv, or .json
+            <div style="display:flex; gap:10px; align-items:center; margin-top:8px;">
+              <select id="ev-upload-type" style="width:auto; margin:0; flex:0 0 180px;">
+                <option value="FIR">FIR / narrative report</option>
+                <option value="SURVEILLANCE">Surveillance note</option>
+                <option value="FINANCIAL">Financial record</option>
+                <option value="SOCIAL_MEDIA">Social media post</option>
+              </select>
+              <input type="file" id="ev-file" accept=".txt,.pdf,.docx,.csv,.json" style="margin:0; flex:1;">
+              <button style="flex:0 0 auto;" onclick="submitEvidenceFile()">⬆ Upload</button>
+            </div>
+            <div id="upload-result" style="margin-top:10px;"></div>
+          </div>
+
+          <b>Or type evidence directly</b>
+          <label style="margin-top:8px;">Evidence type</label>
+          <select id="ev-type">
+            <option value="FIR">FIR / narrative report</option>
+            <option value="SURVEILLANCE">Surveillance note</option>
+            <option value="FINANCIAL">Financial record</option>
+            <option value="SOCIAL_MEDIA">Social media post</option>
+            <option value="CDR">Call record (CDR)</option>
+          </select>
+          <label>Description / notes (free text)</label>
+          <textarea id="ev-text" rows="3" placeholder="e.g. Selvi Reddy was seen meeting an unidentified male near KK Nagar..."></textarea>
+          <label>Names mentioned (comma separated, optional — auto-detected from text if left blank)</label>
+          <input id="ev-names" placeholder="e.g. Selvi Reddy, Farook Selvam">
+          <div id="ev-cdr-fields" style="display:none;">
+            <label>Caller number</label>
+            <input id="ev-caller">
+            <label>Receiver number</label>
+            <input id="ev-receiver">
+          </div>
+          <button onclick="submitEvidence()">➕ Add Evidence &amp; Re-run Pipeline</button>
+          <div id="evidence-result" style="margin-top:14px;"></div>
+        </div>
+
+        <div id="panel-lookup" class="panel">
+          <p style="color:#666; font-size:13px;">Enter a new crime + suspects for THIS case. The system checks them against this case's graph and folds the new crime in.</p>
+          <label>Case reference (for this new sub-record)</label>
+          <input id="lk-case-id" value="">
+          <label>Date</label>
+          <input id="lk-date" value="2026-08-30">
+          <label>Description</label>
+          <textarea id="lk-desc" rows="2">Follow-up enquiry.</textarea>
+          <label>Suspect names (comma separated)</label>
+          <input id="lk-names" placeholder="e.g. Selvi Reddy, New Suspect Name">
+          <button onclick="lookupSuspects()">🔍 Check Suspects</button>
+          <div id="lookup-results" style="margin-top:16px;"></div>
+        </div>
+
+        <div id="panel-crosslinks" class="panel">
+          <p style="color:#666; font-size:13px;">Explicit links to OTHER cases' graphs, based on shared people, phone numbers, vehicles, or names. Graphs are never merged — this is a separate index on top of them.</p>
+          <div id="crosslinks-list"></div>
+        </div>
+
+        <div id="panel-summary" class="panel">
+          <p style="color:#666; font-size:13px;">AI-generated investigator briefing for this case (Gemini when configured, rule-based fallback otherwise).</p>
+          <button onclick="loadAiSummary()">🤖 Generate Summary</button>
+          <div id="ai-summary-box" style="margin-top:14px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NEW CASE MODAL -->
+<div class="modal-overlay" id="new-case-modal">
+  <div class="modal">
+    <h3>Create New Case</h3>
+    <label>Title</label>
+    <input id="nc-title" placeholder="e.g. Suspected extortion near Marina Beach">
+    <label>Description</label>
+    <textarea id="nc-desc" rows="3"></textarea>
+    <label>Police station</label>
+    <input id="nc-station">
+    <label>Incident type</label>
+    <input id="nc-type" placeholder="e.g. Extortion, Robbery, Human Trafficking">
+    <div class="modal-actions">
+      <button class="secondary" onclick="closeNewCaseModal()">Cancel</button>
+      <button onclick="createCase()">Create Case</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const API = "";
+let network = null;
+let cases = [];
+let activeCaseId = null;
+
+document.getElementById("ev-type").addEventListener("change", (e) => {
+  document.getElementById("ev-cdr-fields").style.display = e.target.value === "CDR" ? "block" : "none";
+});
+
+async function init() {
+  await loadBackendStatus();
+  await loadHeaderStats();
+  await loadCases();
+}
+
+async function loadBackendStatus() {
+  try {
+    const res = await fetch(`${API}/system/backend`);
+    const s = await res.json();
+    const badge = document.getElementById("backend-badge");
+    badge.className = s.backend;
+    badge.textContent = s.backend === "neo4j" ? "● Neo4j connected" : "● In-memory fallback (Neo4j unreachable)";
+    badge.title = s.neo4j_error || `Connected to ${s.neo4j_uri}`;
+  } catch (e) { /* non-critical */ }
+}
+
+async function loadHeaderStats() {
+  const res = await fetch(`${API}/stats`);
+  const s = await res.json();
+  document.getElementById("header-stats").innerHTML = `
+    <div class="stat"><span class="num">${s.total_investigations}</span><span class="lbl">Cases</span></div>
+    <div class="stat"><span class="num">${s.total_people}</span><span class="lbl">People</span></div>
+    <div class="stat"><span class="num">${s.total_evidence_records}</span><span class="lbl">Records</span></div>
+    <div class="stat"><span class="num">${s.flagged_for_review}</span><span class="lbl">In Review</span></div>
+    <div class="stat"><span class="num">${s.cross_case_links}</span><span class="lbl">Cross-Case Links</span></div>
+  `;
+}
+
+async function loadCases() {
+  const res = await fetch(`${API}/cases`);
+  const data = await res.json();
+  cases = data.cases;
+  renderCaseList();
+}
+
+function renderCaseList() {
+  const q = document.getElementById("case-search").value.toLowerCase();
+  const list = document.getElementById("case-list");
+  list.innerHTML = "";
+  cases
+    .filter(c => !q || c.case_id.toLowerCase().includes(q) || c.title.toLowerCase().includes(q) || (c.police_station||"").toLowerCase().includes(q))
+    .forEach(c => {
+      const div = document.createElement("div");
+      div.className = "case-item" + (c.case_id === activeCaseId ? " active" : "");
+      div.onclick = () => selectCase(c.case_id);
+      div.innerHTML = `
+        <div class="cid">${c.case_id} ${c.source === 'manual' ? '<span class="badge new">new</span>' : ''}</div>
+        <div class="ctitle">${c.title}</div>
+        <div class="cmeta">${c.person_count} people · ${c.record_count} records ${c.review_count ? `· <span class="badge review">${c.review_count} review</span>` : ''}</div>
+      `;
+      list.appendChild(div);
+    });
+}
+
+function openNewCaseModal() { document.getElementById("new-case-modal").classList.add("active"); }
+function closeNewCaseModal() { document.getElementById("new-case-modal").classList.remove("active"); }
+
+async function createCase() {
+  const body = {
+    title: document.getElementById("nc-title").value || "Untitled case",
+    description: document.getElementById("nc-desc").value,
+    police_station: document.getElementById("nc-station").value,
+    incident_type: document.getElementById("nc-type").value,
+  };
+  const res = await fetch(`${API}/cases`, {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  closeNewCaseModal();
+  ["nc-title","nc-desc","nc-station","nc-type"].forEach(id => document.getElementById(id).value = "");
+  await loadHeaderStats();
+  await loadCases();
+  selectCase(data.case.case_id);
+}
+
+async function selectCase(caseId) {
+  activeCaseId = caseId;
+  renderCaseList();
+  document.getElementById("no-case-selected").style.display = "none";
+  document.getElementById("case-view").style.display = "block";
+  document.getElementById("lk-case-id").value = `${caseId}-FOLLOWUP-${Date.now().toString().slice(-4)}`;
+
+  const res = await fetch(`${API}/cases/${caseId}`);
+  const data = await res.json();
+  const c = data.case;
+  document.getElementById("cv-title").textContent = `${c.case_id} — ${c.title}`;
+  document.getElementById("cv-meta").textContent = `${c.police_station || 'No station on file'} · ${c.incident_type || 'General'} · opened ${c.created_at || 'n/a'}`;
+  document.getElementById("cv-status").textContent = c.status;
+  document.getElementById("cv-link-count").textContent = data.cross_case_links ? `(${data.cross_case_links})` : "";
+
+  showCaseTab("graph");
+}
+
+function showCaseTab(name) {
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === name));
+  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+  document.getElementById(`panel-${name}`).classList.add("active");
+  if (name === "graph") loadGraph();
+  if (name === "review") loadReviewQueue();
+  if (name === "crosslinks") loadCrossLinks();
+}
+
+async function rebuildCase() {
+  await fetch(`${API}/cases/${activeCaseId}/rebuild`, { method: "POST" });
+  await loadHeaderStats();
+  await loadCases();
+  await selectCase(activeCaseId);
+}
+
+async function loadGraph() {
+  const res = await fetch(`${API}/cases/${activeCaseId}/graph`);
+  const data = await res.json();
+  const nodes = data.nodes.map(n => ({
+    id: n.id, label: n.label,
+    color: n.group === "person" ? "#4a7dfc" : "#f5a623",
+    shape: n.group === "person" ? "dot" : "box",
+  }));
+  const edges = data.edges.map(e => ({
+    from: e.from, to: e.to, label: e.label, arrows: "to", font: { size: 10 },
+    width: e.weight > 1 ? Math.min(1 + e.weight * 0.6, 10) : 1,
+    title: e.weight > 1 ? `${e.weight} combined connections` : undefined,
+  }));
+  const container = document.getElementById("graph");
+  network = new vis.Network(container, { nodes, edges }, {
+    physics: { stabilization: true },
+    edges: { color: "#999" },
+  });
+}
+
+async function loadReviewQueue() {
+  const res = await fetch(`${API}/cases/${activeCaseId}/review-queue`);
+  const data = await res.json();
+  const tbody = document.querySelector("#review-table tbody");
+  tbody.innerHTML = "";
+  document.getElementById("review-empty").style.display = data.review_queue.length ? "none" : "block";
+  data.review_queue.forEach(item => {
+    tbody.innerHTML += `<tr>
+      <td>${item.candidate_name}</td>
+      <td>${item.matched_person_id}</td>
+      <td>${(item.confidence * 100).toFixed(0)}%</td>
+      <td>${item.reasons.join(", ")}</td>
+      <td>${item.source_record}</td>
+    </tr>`;
+  });
+}
+
+async function submitEvidence() {
+  const type = document.getElementById("ev-type").value;
+  const names = document.getElementById("ev-names").value.split(",").map(s => s.trim()).filter(Boolean);
+  const body = {
+    source_type: type,
+    text: document.getElementById("ev-text").value,
+    mentioned_names: names,
+  };
+  if (type === "CDR") {
+    body.caller_number = document.getElementById("ev-caller").value;
+    body.receiver_number = document.getElementById("ev-receiver").value;
+  }
+  const res = await fetch(`${API}/cases/${activeCaseId}/evidence`, {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  document.getElementById("evidence-result").innerHTML = renderEvidenceResultCard([data.evidence], data.stats, data.new_cross_case_links);
+  document.getElementById("ev-text").value = "";
+  document.getElementById("ev-names").value = "";
+  await loadHeaderStats();
+  await loadCases();
+  await selectCase(activeCaseId);
+  showCaseTab("evidence");
+}
+
+async function submitEvidenceFile() {
+  const fileInput = document.getElementById("ev-file");
+  const resultBox = document.getElementById("upload-result");
+  if (!fileInput.files.length) {
+    resultBox.innerHTML = `<div class="card" style="background:#fff5f5;">Choose a file first.</div>`;
+    return;
+  }
+  resultBox.innerHTML = `<div class="card">Uploading and running through preprocessing → extraction → resolution…</div>`;
+
+  const formData = new FormData();
+  formData.append("file", fileInput.files[0]);
+  formData.append("source_type", document.getElementById("ev-upload-type").value);
+
+  const res = await fetch(`${API}/cases/${activeCaseId}/evidence/upload`, { method: "POST", body: formData });
+  const data = await res.json();
+
+  if (!res.ok) {
+    resultBox.innerHTML = `<div class="card" style="background:#fff5f5;"><b>Upload failed:</b> ${data.detail || "unknown error"}</div>`;
+    return;
+  }
+
+  resultBox.innerHTML = renderEvidenceResultCard(data.evidence, data.stats, data.new_cross_case_links);
+  fileInput.value = "";
+  await loadHeaderStats();
+  await loadCases();
+  await selectCase(activeCaseId);
+  showCaseTab("evidence");
+}
+
+function renderEvidenceResultCard(evidenceItems, stats, crossLinks) {
+  const linkCount = crossLinks.length;
+  const items = evidenceItems.map(ev => {
+    const report = (ev._preprocessing_report || []);
+    const reportHtml = report.length
+      ? `<div style="font-size:12px; color:#666; margin-top:4px;">Preprocessing: ${report.join("; ")}</div>`
+      : "";
+    const namesHtml = ev.mentioned_names && ev.mentioned_names.length
+      ? `<div style="font-size:12px; color:#666;">Detected names: ${ev.mentioned_names.join(", ")}</div>`
+      : "";
+    return `<div style="margin-bottom:8px;">
+      <b>${ev.record_id}</b> (${ev.source_type})
+      ${namesHtml}
+      ${reportHtml}
+    </div>`;
+  }).join("");
+  return `
+    <div class="card" style="background:#f4fbf4;">
+      <b>✓ ${evidenceItems.length} evidence item(s) added</b>
+      <div style="margin-top:8px;">${items}</div>
+      Graph now has ${stats.total_people} people, ${stats.total_cases} records, ${stats.flagged_for_review} flagged for review.
+      ${linkCount ? `<br><b>${linkCount} cross-case link(s)</b> now involve this case — see the "Cross-Case Links" tab.` : ""}
+    </div>`;
+}
+
+async function lookupSuspects() {
+  const body = {
+    case_id: document.getElementById("lk-case-id").value,
+    date: document.getElementById("lk-date").value,
+    description: document.getElementById("lk-desc").value,
+    suspect_names: document.getElementById("lk-names").value.split(",").map(s => s.trim()).filter(Boolean),
+  };
+  const res = await fetch(`${API}/cases/${activeCaseId}/suspect-lookup`, {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  const resultsDiv = document.getElementById("lookup-results");
+  resultsDiv.innerHTML = "";
+  data.suspects.forEach(s => {
+    const badgeClass = s.status === "KNOWN_SUSPECT" ? "known" : s.status === "POSSIBLE_MATCH_NEEDS_CONFIRMATION" ? "review" : "new";
+    resultsDiv.innerHTML += `
+      <div class="card">
+        <b>${s.suspect_name_entered}</b>
+        <span class="badge ${badgeClass}">${s.status}</span>
+        <span style="float:right;">Priority score: <b>${s.priority_score}</b></span>
+        <pre>${JSON.stringify(s, null, 2)}</pre>
+      </div>`;
+  });
+  await loadHeaderStats();
+  await loadCases();
+}
+
+async function loadCrossLinks() {
+  const res = await fetch(`${API}/cases/${activeCaseId}/cross-case-links`);
+  const data = await res.json();
+  const box = document.getElementById("crosslinks-list");
+  if (!data.cross_case_links.length) {
+    box.innerHTML = `<div class="empty-state">No cross-case links detected for this case yet.</div>`;
+    return;
+  }
+  box.innerHTML = data.cross_case_links.map(l => {
+    const otherCase = l.case_a === activeCaseId ? l.case_b : l.case_a;
+    return `<div class="cross-link-row">
+      <span class="badge link">${l.link_type.replace(/_/g,' ')}</span>
+      linked to case <b>${otherCase}</b> via <b>${l.shared_value}</b>
+      <span style="float:right; color:#888;">confidence ${(l.confidence*100).toFixed(0)}%</span>
+    </div>`;
+  }).join("");
+}
+
+async function loadAiSummary() {
+  const box = document.getElementById("ai-summary-box");
+  box.innerHTML = "Generating…";
+  const res = await fetch(`${API}/cases/${activeCaseId}/ai-summary`);
+  const data = await res.json();
+  box.innerHTML = `
+    <div class="card">
+      <pre style="white-space: pre-wrap; font-family: Arial, sans-serif; font-size: 14px; background: none; padding: 0;">${data.summary}</pre>
+      <div style="color:#999; font-size: 11px; margin-top: 8px;">engine: ${data.engine}</div>
+    </div>`;
+}
+
+init();
+</script>
+</body>
+</html>

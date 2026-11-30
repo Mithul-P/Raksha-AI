@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0038  Case: 
+Subject: P0100  Date: 2026-04-25 21:14
+Location: L0004  Officer: OFF001  Source: Informant
+Confidence: Low  Status: Verified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

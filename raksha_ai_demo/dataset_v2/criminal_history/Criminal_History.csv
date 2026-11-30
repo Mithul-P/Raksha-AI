@@ -1,0 +1,51 @@
+Person_ID,Full_Name,Alias,Date_of_Birth,Gender,Address,Phone_Number,Previous_Case_ID,Previous_Offence,Conviction_Status,Known_Associate_ID,Record_Status
+P0001,Senthil Kumar,Senthil Kumaar,1972-01-03,Male,"Guindy, Chennai, Tamil Nadu",9433218196,C0111,Theft,Pending,P0006,Active
+P0002,Divya Kumar,,1976-06-28,Female,"T Nagar, Chennai, Tamil Nadu",9654235116,,,Convicted,P0001,Active
+P0003,Selvi Reddy,Selvi,1993-03-12,Female,"KK Nagar, Madurai, Tamil Nadu",9034131647,,,Acquitted,P0002,Active
+P0004,Divya Rani,Divya Rani,1990-04-21,Female,"Palayamkottai, Tirunelveli, Tamil Nadu",9503056413,C0137,Theft,Convicted,P0002,Active
+P0005,Farook Selvam,F. Selvam,1997-10-03,Female,"Woraiyur, Tiruchirappalli, Tamil Nadu",9328710122,,Assault,Pending,P0006,Active
+P0006,Anitha Subramani,Anitha,1989-11-17,Male,"Hasthampatti, Salem, Tamil Nadu",9627048281,,,Acquitted,P0004,Active
+P0007,Prakash Raj,P. Raj,1981-05-15,Male,"Velachery, Chennai, Tamil Nadu",9513338726,,Cheating,,P0008,Active
+P0008,Imran Gounder,I. Gounder,1988-07-23,Female,"Velachery, Chennai, Tamil Nadu",9360260647,C0066,,,P0007,Active
+P0009,Karthik Gounder,,1985-07-04,Male,"Royapuram, Chennai, Tamil Nadu",9820812191,,Cheating,Convicted,P0008,Active
+P0010,Lakshmi Reddy,Lakshmi,1970-08-20,Male,"Guindy, Chennai, Tamil Nadu",9534624751,,,Pending,P0009,Active
+P0011,Kavitha Naidu,K. Naidu,1986-02-04,Male,"Velachery, Chennai, Tamil Nadu",9849808412,,,Pending,P0007,Active
+P0367,Harish Devi,,1988-12-03,Female,"Fairlands, Salem, Tamil Nadu",9977457314,C0060,,Convicted,,Active
+P0244,Ramesh Reddy,Ramesh Reddy,1971-01-28,Male,"Villapuram, Madurai, Tamil Nadu",9420448207,,Cheating,Acquitted,,Active
+P0112,Kavitha Pillai,,1984-11-19,Male,"Srirangam, Tiruchirappalli, Tamil Nadu",9096902959,C0077,Cheating,,,Active
+P0086,Stephen Basha,,1995-06-04,Male,"Villapuram, Madurai, Tamil Nadu",9654793564,,Theft,,,Active
+P0136,Manoj Pillai,Manoj,1987-07-11,Female,"Palayamkottai, Tirunelveli, Tamil Nadu",9699586693,C0136,Theft,Pending,,Active
+P0117,Yasmin Gounder,,1979-02-25,Female,"Royapuram, Chennai, Tamil Nadu",9374160898,,Theft,Acquitted,,Active
+P0251,Arun Kumar,Arun,1976-09-02,Male,"Anna Nagar, Madurai, Tamil Nadu",9256366941,,Assault,Acquitted,,Active
+P0388,Divya Raj,Divya,1971-01-01,Male,"Gandhipuram, Coimbatore, Tamil Nadu",9078356743,C0097,Theft,,,Active
+P0022,Divya Khan,Divya,2000-05-24,Female,"Hasthampatti, Salem, Tamil Nadu",9313518233,,Theft,Pending,,Active
+P0098,Joseph Reddy,,1985-05-21,Male,"Tambaram, Chennai, Tamil Nadu",9121965652,,Theft,Acquitted,,Active
+P0347,Anitha Pandian,A. Pandian,1980-03-22,Female,"KK Nagar, Madurai, Tamil Nadu",9820967904,,Assault,Convicted,,Active
+P0325,Farook Rani,F. Rani,1981-02-12,Male,"Peelamedu, Coimbatore, Tamil Nadu",9389097283,,Theft,Acquitted,,Active
+P0316,Rajesh Fernandes,R. Fernandes,2000-03-02,Male,"Thillai Nagar, Tiruchirappalli, Tamil Nadu",9912662015,,,Pending,,Active
+P0041,Arun Devi,Arun,1975-01-05,Male,"T Nagar, Chennai, Tamil Nadu",9667525459,,,Acquitted,,Active
+P0293,Arun Naidu,,1994-05-07,Male,"Gandhipuram, Coimbatore, Tamil Nadu",9820970231,,Theft,Acquitted,,Active
+P0342,Bala Murthy,,1973-06-12,Male,"RS Puram, Coimbatore, Tamil Nadu",9503058721,,,Acquitted,,Active
+P0021,Lakshmi Basha,,2001-09-25,Male,"Anna Nagar, Chennai, Tamil Nadu",9948083136,C0125,Theft,Convicted,,Active
+P0168,Naveen Fernandes,N. Fernandes,2000-03-07,Female,"Anna Nagar, Madurai, Tamil Nadu",9051204618,,Assault,Pending,,Active
+P0210,Joseph Sharma,,1970-01-22,Female,"KK Nagar, Madurai, Tamil Nadu",9011947072,,Theft,Acquitted,,Active
+P0208,Vijay Kumar,Vijay,1972-01-20,Male,"Sathuvachari, Vellore, Tamil Nadu",9181753443,C0105,Theft,Acquitted,,Active
+P0392,Manoj Pandian,Manoj,1983-01-11,Female,"Gandhipuram, Coimbatore, Tamil Nadu",9408509549,C0122,,,,Active
+P0165,Joseph Pillai,Joseph Pillai,1987-09-15,Male,"T Nagar, Chennai, Tamil Nadu",9820055778,C0004,,Acquitted,,Active
+P0350,Deepa Chettiar,Deepa Chettiar,1995-06-03,Female,"Velachery, Chennai, Tamil Nadu",9871121663,,Theft,Convicted,,Active
+P0413,Dinesh Pillai,D. Pillai,1983-06-24,Male,"Thirunagar, Madurai, Tamil Nadu",9839589477,C0023,,,,Active
+P0056,Ganesh Chettiar,,1987-04-04,Male,"Peelamedu, Coimbatore, Tamil Nadu",9571928565,C0131,Assault,,,Active
+P0033,Ramesh Khan,,1982-03-26,Female,"Melapalayam, Tirunelveli, Tamil Nadu",9095214562,C0139,Cheating,Acquitted,,Active
+P0351,Revathi Raj,,1997-05-09,Male,"Royapuram, Chennai, Tamil Nadu",9605673030,,Assault,Acquitted,,Active
+P0120,Saravanan Pandian,,1978-09-19,Male,"Singanallur, Coimbatore, Tamil Nadu",9850821486,,Theft,Pending,,Active
+P0158,Deepa Devi,Deepa,1981-08-11,Female,"Shevapet, Salem, Tamil Nadu",9043416518,C0082,Assault,,,Active
+P0230,Selvi Gounder,,1980-10-02,Male,"Medical College Rd, Thanjavur, Tamil Nadu",9647158904,,Assault,Acquitted,,Active
+P0204,Yasmin Khan,Y. Khan,1991-07-12,Female,"Shevapet, Salem, Tamil Nadu",9058077879,,,Convicted,,Active
+P0266,Abdul Naidu,,1995-11-23,Female,"MC Road, Thanjavur, Tamil Nadu",9060290846,C0111,Assault,Acquitted,,Active
+P0334,Geetha Selvam,,1999-09-23,Female,"Peelamedu, Coimbatore, Tamil Nadu",9320293908,,,,,Active
+P0119,Ganesh Selvam,,1989-05-09,Female,"Gandhipuram, Coimbatore, Tamil Nadu",9653074505,C0148,Cheating,,,Active
+P0077,Stephen Reddy,S. Reddy,1995-04-18,Female,"Peelamedu, Coimbatore, Tamil Nadu",9403317393,C0020,Assault,Convicted,,Active
+P0296,Selvi Murthy,Selvi,1999-01-03,Female,"Fairlands, Salem, Tamil Nadu",9856724380,C0041,Theft,Acquitted,,Active
+P0400,Joseph Pandian,,1993-11-21,Female,"MC Road, Thanjavur, Tamil Nadu",9722981209,C0141,,Pending,,Active
+P0260,Arun Pillai,,1985-07-27,Male,"T Nagar, Chennai, Tamil Nadu",9031030372,C0055,,,,Active
+P0228,Saravanan Chettiar,,1979-04-10,Female,"Singanallur, Coimbatore, Tamil Nadu",9742662991,C0057,Assault,,,Active

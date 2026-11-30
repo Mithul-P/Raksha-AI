@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0033  Case: 
+Subject: P0183  Date: 2026-01-08 11:32
+Location: L0120  Officer: OFF007  Source: Field Officer
+Confidence: High  Status: Verified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

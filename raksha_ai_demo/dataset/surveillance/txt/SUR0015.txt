@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0015  Case: 
+Subject: P0130  Date: 2026-02-10 21:07
+Location: L0075  Officer: OFF011  Source: Informant
+Confidence: Medium  Status: Unverified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

@@ -1,0 +1,23 @@
+networkx
+fastapi
+uvicorn
+pydantic
+neo4j
+python-multipart
+pdfplumber
+python-docx
+
+# Optional: only needed if you set GEMINI_API_KEY to enable real Gemini-
+# generated case summaries. Without it (or without this package installed)
+# the AI Summary tab automatically falls back to a rule-based summary
+# built from the same graph data, so the app works either way.
+# google-generativeai
+
+# Notes on `neo4j` and `networkx`:
+# - `neo4j` (the official Bolt driver) is the PRIMARY graph backend now,
+#   matching the pitch deck's business-model line item.
+# - `networkx` is kept as the AUTOMATIC FALLBACK knowledge_graph.py uses
+#   if no Neo4j instance is reachable (wrong creds, DB not running,
+#   offline demo laptop) -- so the app never breaks mid-demo. Check
+#   GET /system/backend to see which one is actually serving requests.
+

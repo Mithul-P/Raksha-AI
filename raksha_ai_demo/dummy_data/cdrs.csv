@@ -1,0 +1,3 @@
+cdr_id,date,caller_number,receiver_number,duration_sec
+CDR_401,2026-08-19,9800011111,9812345678,340
+CDR_402,2026-08-23,9800022222,9800011111,95

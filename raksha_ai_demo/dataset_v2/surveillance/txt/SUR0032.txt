@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0032  Case: 
+Subject: P0333  Date: 2026-03-24 13:50
+Location: L0222  Officer: OFF010  Source: Informant
+Confidence: Low  Status: Verified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

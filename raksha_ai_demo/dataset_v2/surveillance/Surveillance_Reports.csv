@@ -1,0 +1,47 @@
+Surveillance_ID,Case_ID,Subject_ID,Observation_Date,Observation_Time,Location_ID,Observation,Associated_Person_ID,Vehicle_ID,Officer_ID,Source_Type,Confidence_Level,Report_Status
+SUR0001,C0002,P0005,2026-04-21,16:15,L0004,"Subject Farook Selvam observed meeting an unidentified male, later identified as Senthil Kumar (P0001), at the premises. Vehicle TN-91-WB-4750 parked outside for 2 hours.",P0001,V0001,OFF004,Informant,High,Verified
+SUR0002,C0002,P0006,2026-03-03,22:23,L0005,"Subject Anitha Subramani observed meeting an unidentified male, later identified as Senthil Kumar (P0001), at the premises. Vehicle TN-32-RP-4119 parked outside for 2 hours.",P0001,V0002,OFF008,CCTV,High,Verified
+SUR0003,C0003,P0002,2026-01-30,16:55,L0001,Subject Divya Kumar seen in conversation with Karthik Gounder (P0009) near the lodging entrance.,P0009,,OFF009,Field Officer,Low,Verified
+SUR0004,C0004,P0007,2026-01-28,15:27,L0224,Subject observed loitering near parked two-wheelers with Prakash Raj (P0007).,P0007,V0003,OFF009,Field Officer,Low,Verified
+SUR0005,C0005,P0008,2026-04-09,17:32,L0225,Subject observed loitering near parked two-wheelers with Prakash Raj (P0007).,P0007,V0004,OFF012,Informant,Low,Unverified
+SUR0006,C0006,P0009,2026-01-10,10:13,L0226,Subject observed loitering near parked two-wheelers with Prakash Raj (P0007).,P0007,V0004,OFF003,Field Officer,High,Unverified
+SUR0007,,P0179,2026-05-18,23:59,L0027,Routine observation. No suspicious activity recorded.,,,OFF010,Field Officer,Medium,Verified
+SUR0008,,P0432,2026-02-02,21:49,L0153,Routine observation. No suspicious activity recorded.,,,OFF006,Field Officer,Medium,Unverified
+SUR0009,,P0062,2026-06-02,11:24,L0191,Routine observation. No suspicious activity recorded.,,,OFF008,CCTV,Low,Unverified
+SUR0010,,P0411,2026-03-17,18:06,L0006,Routine observation. No suspicious activity recorded.,,,OFF007,Informant,High,Verified
+SUR0011,,P0345,2026-05-16,15:12,L0164,Routine observation. No suspicious activity recorded.,,,OFF012,Informant,Low,Unverified
+SUR0012,,P0178,2026-05-22,23:53,L0109,Routine observation. No suspicious activity recorded.,,,OFF011,CCTV,High,Verified
+SUR0013,,P0073,2026-03-11,23:31,L0001,Routine observation. No suspicious activity recorded.,,,OFF002,Field Officer,High,Unverified
+SUR0014,,P0401,2026-04-01,13:18,L0173,Routine observation. No suspicious activity recorded.,,,OFF008,CCTV,Medium,Verified
+SUR0015,,P0130,2026-02-10,21:07,L0075,Routine observation. No suspicious activity recorded.,,,OFF011,Informant,Medium,Unverified
+SUR0016,,P0173,2026-01-21,15:23,L0056,Routine observation. No suspicious activity recorded.,,,OFF010,CCTV,Medium,Verified
+SUR0017,,P0287,2026-01-17,10:40,L0014,Routine observation. No suspicious activity recorded.,,,OFF010,Field Officer,Medium,Unverified
+SUR0018,,P0157,2026-02-24,16:27,L0121,Routine observation. No suspicious activity recorded.,,,OFF005,Field Officer,Medium,Verified
+SUR0019,,P0304,2026-02-26,19:40,L0066,Routine observation. No suspicious activity recorded.,,,OFF002,Field Officer,Low,Verified
+SUR0020,,P0290,2026-02-14,14:20,L0134,Routine observation. No suspicious activity recorded.,,,OFF001,Informant,Low,Verified
+SUR0021,,P0136,2026-04-25,15:28,L0182,Routine observation. No suspicious activity recorded.,,,OFF001,Field Officer,High,Unverified
+SUR0022,,P0004,2026-03-21,09:31,L0113,Routine observation. No suspicious activity recorded.,,,OFF001,CCTV,High,Verified
+SUR0023,,P0089,2026-02-17,16:20,L0093,Routine observation. No suspicious activity recorded.,,,OFF004,Informant,Low,Verified
+SUR0024,,P0097,2026-01-28,20:26,L0066,Routine observation. No suspicious activity recorded.,,,OFF003,Field Officer,Low,Verified
+SUR0025,,P0295,2026-03-22,08:31,L0089,Routine observation. No suspicious activity recorded.,,,OFF006,CCTV,Low,Verified
+SUR0026,,P0050,2026-03-09,20:39,L0100,Routine observation. No suspicious activity recorded.,,,OFF001,CCTV,Low,Unverified
+SUR0027,,P0284,2026-05-26,09:28,L0043,Routine observation. No suspicious activity recorded.,,,OFF004,Informant,High,Verified
+SUR0028,,P0387,2026-04-18,09:01,L0218,Routine observation. No suspicious activity recorded.,,,OFF009,Field Officer,Low,Unverified
+SUR0029,,P0334,2026-04-05,19:06,L0170,Routine observation. No suspicious activity recorded.,,,OFF003,Field Officer,Medium,Unverified
+SUR0030,,P0198,2026-04-19,21:24,L0072,Routine observation. No suspicious activity recorded.,,,OFF005,CCTV,Low,Unverified
+SUR0031,,P0196,2026-03-30,07:35,L0044,Routine observation. No suspicious activity recorded.,,,OFF005,CCTV,High,Verified
+SUR0032,,P0333,2026-03-24,13:50,L0222,Routine observation. No suspicious activity recorded.,,,OFF010,Informant,Low,Verified
+SUR0033,,P0183,2026-01-08,11:32,L0120,Routine observation. No suspicious activity recorded.,,,OFF007,Field Officer,High,Verified
+SUR0034,,P0267,2026-03-31,09:16,L0089,Routine observation. No suspicious activity recorded.,,,OFF004,Informant,Low,Verified
+SUR0035,,P0166,2026-03-31,10:00,L0175,Routine observation. No suspicious activity recorded.,,,OFF004,Field Officer,Low,Unverified
+SUR0036,,P0173,2026-05-29,09:34,L0214,Routine observation. No suspicious activity recorded.,,,OFF002,Informant,Low,Verified
+SUR0037,,P0399,2026-02-21,22:54,L0090,Routine observation. No suspicious activity recorded.,,,OFF004,Informant,High,Unverified
+SUR0038,,P0100,2026-04-25,21:14,L0004,Routine observation. No suspicious activity recorded.,,,OFF001,Informant,Low,Verified
+SUR0039,,P0416,2026-03-04,23:57,L0014,Routine observation. No suspicious activity recorded.,,,OFF009,CCTV,High,Verified
+SUR0040,,P0378,2026-05-06,20:50,L0111,Routine observation. No suspicious activity recorded.,,,OFF007,Informant,High,Verified
+SUR0041,,P0298,2026-02-05,06:21,L0222,Routine observation. No suspicious activity recorded.,,,OFF001,CCTV,High,Unverified
+SUR0042,,P0018,2026-04-05,21:18,L0155,Routine observation. No suspicious activity recorded.,,,OFF005,CCTV,Low,Unverified
+SUR0043,,P0013,2026-04-26,09:56,L0218,Routine observation. No suspicious activity recorded.,,,OFF005,Field Officer,Low,Unverified
+SUR0044,,P0409,2026-05-05,12:35,L0112,Routine observation. No suspicious activity recorded.,,,OFF011,CCTV,High,Verified
+SUR0045,,P0396,2026-03-27,17:26,L0178,Routine observation. No suspicious activity recorded.,,,OFF008,CCTV,Low,Unverified
+SUR0046,,P0307,2026-02-15,18:11,L0119,Routine observation. No suspicious activity recorded.,,,OFF012,CCTV,High,Verified

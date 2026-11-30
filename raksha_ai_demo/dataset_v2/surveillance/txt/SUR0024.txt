@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0024  Case: 
+Subject: P0097  Date: 2026-01-28 20:26
+Location: L0066  Officer: OFF003  Source: Field Officer
+Confidence: Low  Status: Verified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

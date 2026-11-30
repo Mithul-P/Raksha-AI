@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0008  Case: 
+Subject: P0432  Date: 2026-02-02 21:49
+Location: L0153  Officer: OFF006  Source: Field Officer
+Confidence: Medium  Status: Unverified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

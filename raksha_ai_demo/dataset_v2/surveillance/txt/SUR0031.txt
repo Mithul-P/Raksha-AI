@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0031  Case: 
+Subject: P0196  Date: 2026-03-30 07:35
+Location: L0044  Officer: OFF005  Source: CCTV
+Confidence: High  Status: Verified
+
+OBSERVATION:
+Routine observation. No suspicious activity recorded.

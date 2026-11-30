@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0004  Case: C0004
+Subject: P0007  Date: 2026-01-28 15:27
+Location: L0224  Officer: OFF009  Source: Field Officer
+Confidence: Low  Status: Verified
+
+OBSERVATION:
+Subject observed loitering near parked two-wheelers with Prakash Raj (P0007).

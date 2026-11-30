@@ -1,0 +1,227 @@
+Location_ID,Location_Name,Address,City,District,State,Latitude,Longitude,Location_Type,Police_Station,Risk_Level
+L0001,Royapuram Lodge,"109, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.129136,80.313591,Lodging,Royapuram PS,High
+L0002,Villapuram Lodge,"183, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.906372,78.169315,Lodging,Villapuram PS,High
+L0003,Town Lodge,"96, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.70771,77.758458,Lodging,Town PS,High
+L0004,Srirangam Lodge,"64, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.76297,78.688509,Lodging,Srirangam PS,High
+L0005,Shevapet Lodge,"142, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.637311,78.118022,Lodging,Shevapet PS,High
+L0006,Srirangam Junction,"172, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.789041,78.708623,Public Place,Srirangam PS,Medium
+L0007,Hasthampatti Bus Stand,"222, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.687208,78.163336,Transport Hub,Hasthampatti PS,High
+L0008,Anna Nagar Market,"190, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.076884,80.291267,Commercial,Anna Nagar PS,Medium
+L0009,T Nagar Colony,"79, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.069165,80.314009,Residence,T Nagar PS,High
+L0010,Velachery Lodge,"192, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.048155,80.313688,Lodging,Velachery PS,High
+L0011,KK Nagar Bus Stand,"107, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.963814,78.127367,Transport Hub,KK Nagar PS,Medium
+L0012,Melapalayam Junction,"172, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.731814,77.747132,Public Place,Melapalayam PS,Low
+L0013,Guindy Colony,"194, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.035803,80.245428,Residence,Guindy PS,High
+L0014,Velachery Bus Stand,"28, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.076052,80.256919,Transport Hub,Velachery PS,High
+L0015,Guindy Lodge,"95, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.080026,80.273792,Lodging,Guindy PS,Low
+L0016,Tambaram Lodge,"73, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.07964,80.264747,Lodging,Tambaram PS,Low
+L0017,Anna Nagar Lodge,"159, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.038723,80.316711,Lodging,Anna Nagar PS,Low
+L0018,Anna Nagar Bus Stand,"32, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.07957,80.251109,Transport Hub,Anna Nagar PS,Low
+L0019,Velachery Colony,"121, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.067496,80.254031,Residence,Velachery PS,Medium
+L0020,Singanallur Market,"220, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.044354,76.910165,Commercial,Singanallur PS,Medium
+L0021,Peelamedu Market,"163, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.985813,76.930863,Commercial,Peelamedu PS,Medium
+L0022,Melapalayam Industrial Estate,"105, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.675568,77.711235,Industrial,Melapalayam PS,Low
+L0023,Tambaram Industrial Estate,"222, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.035278,80.222186,Industrial,Tambaram PS,Medium
+L0024,Singanallur Industrial Estate,"14, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.06364,76.965841,Industrial,Singanallur PS,Low
+L0025,Guindy Bus Stand,"45, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.045619,80.273958,Transport Hub,Guindy PS,Low
+L0026,Town Bus Stand,"119, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.739345,77.782688,Transport Hub,Town PS,Low
+L0027,Srirangam Industrial Estate,"180, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.823396,78.728577,Industrial,Srirangam PS,Medium
+L0028,Woraiyur Lodge,"240, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.750759,78.739289,Lodging,Woraiyur PS,High
+L0029,Hasthampatti Colony,"163, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.652988,78.13333,Residence,Hasthampatti PS,Medium
+L0030,RS Puram Lodge,"174, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.044931,76.90928,Lodging,RS Puram PS,Low
+L0031,Gandhipuram Colony,"133, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.982102,76.922266,Residence,Gandhipuram PS,Low
+L0032,RS Puram Junction,"142, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.99566,76.944435,Public Place,RS Puram PS,Low
+L0033,Town Bus Stand,"135, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.701582,77.802369,Transport Hub,Town PS,Low
+L0034,Anna Nagar Lodge,"84, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.883874,78.136726,Lodging,Anna Nagar PS,Low
+L0035,Gandhipuram Bus Stand,"89, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.036838,76.959916,Transport Hub,Gandhipuram PS,Low
+L0036,T Nagar Industrial Estate,"148, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.06459,80.280492,Industrial,T Nagar PS,Medium
+L0037,Singanallur Bus Stand,"44, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.040077,76.941018,Transport Hub,Singanallur PS,Low
+L0038,Tambaram Bus Stand,"60, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.116567,80.254759,Transport Hub,Tambaram PS,Medium
+L0039,Karanthai Lodge,"134, Karanthai Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.753958,79.125873,Lodging,Karanthai PS,Low
+L0040,Anna Nagar Industrial Estate,"128, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.889118,78.100083,Industrial,Anna Nagar PS,Low
+L0041,RS Puram Bus Stand,"152, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.009755,76.906245,Transport Hub,RS Puram PS,Low
+L0042,Palayamkottai Bus Stand,"35, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.683413,77.745094,Transport Hub,Palayamkottai PS,Medium
+L0043,Singanallur Bus Stand,"20, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.030163,76.993813,Transport Hub,Singanallur PS,Low
+L0044,Royapuram Colony,"157, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.097702,80.26471,Residence,Royapuram PS,Medium
+L0045,Guindy Bus Stand,"187, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.128043,80.244564,Transport Hub,Guindy PS,Low
+L0046,Thirunagar Industrial Estate,"160, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.899458,78.106627,Industrial,Thirunagar PS,High
+L0047,Sathuvachari Market,"8, Sathuvachari Main Road",Vellore,Vellore,Tamil Nadu,12.96171,79.16796,Commercial,Sathuvachari PS,Medium
+L0048,Tambaram Market,"169, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.056815,80.274069,Commercial,Tambaram PS,Medium
+L0049,Fairlands Industrial Estate,"144, Fairlands Main Road",Salem,Salem,Tamil Nadu,11.683656,78.188885,Industrial,Fairlands PS,Medium
+L0050,Thillai Nagar Lodge,"185, Thillai Nagar Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.833057,78.708713,Lodging,Thillai Nagar PS,Medium
+L0051,Guindy Market,"214, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.092205,80.252675,Commercial,Guindy PS,Medium
+L0052,Peelamedu Junction,"211, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.013222,76.945494,Public Place,Peelamedu PS,High
+L0053,Anna Nagar Industrial Estate,"183, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.054936,80.274164,Industrial,Anna Nagar PS,Medium
+L0054,Villapuram Industrial Estate,"6, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.934169,78.086698,Industrial,Villapuram PS,Low
+L0055,Peelamedu Bus Stand,"160, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.993631,76.979107,Transport Hub,Peelamedu PS,Low
+L0056,Guindy Industrial Estate,"5, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.042964,80.261934,Industrial,Guindy PS,Medium
+L0057,Palayamkottai Lodge,"189, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.668757,77.800231,Lodging,Palayamkottai PS,High
+L0058,Town Colony,"4, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.738267,77.727009,Residence,Town PS,High
+L0059,Sathuvachari Lodge,"206, Sathuvachari Main Road",Vellore,Vellore,Tamil Nadu,12.917374,79.13118,Lodging,Sathuvachari PS,Low
+L0060,RS Puram Colony,"73, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.028752,76.995812,Residence,RS Puram PS,Low
+L0061,Srirangam Industrial Estate,"53, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.792289,78.733846,Industrial,Srirangam PS,Low
+L0062,Royapuram Market,"204, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.090965,80.297449,Commercial,Royapuram PS,Medium
+L0063,Tambaram Lodge,"134, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.044483,80.221419,Lodging,Tambaram PS,Medium
+L0064,RS Puram Industrial Estate,"127, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.010697,76.925971,Industrial,RS Puram PS,Medium
+L0065,Royapuram Colony,"124, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.044327,80.227455,Residence,Royapuram PS,Medium
+L0066,Hasthampatti Lodge,"9, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.664548,78.135372,Lodging,Hasthampatti PS,Medium
+L0067,MC Road Industrial Estate,"131, MC Road Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.785749,79.161453,Industrial,MC Road PS,High
+L0068,Velachery Lodge,"59, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.113171,80.264886,Lodging,Velachery PS,Low
+L0069,Peelamedu Junction,"33, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.03832,76.978511,Public Place,Peelamedu PS,Low
+L0070,KK Nagar Colony,"149, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.953548,78.117327,Residence,KK Nagar PS,Medium
+L0071,Royapuram Industrial Estate,"215, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.07156,80.269691,Industrial,Royapuram PS,Medium
+L0072,Velachery Industrial Estate,"83, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.093541,80.277014,Industrial,Velachery PS,Low
+L0073,Anna Nagar Junction,"226, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.114414,80.262352,Public Place,Anna Nagar PS,High
+L0074,Woraiyur Lodge,"187, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.83973,78.724207,Lodging,Woraiyur PS,Medium
+L0075,Katpadi Bus Stand,"233, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.964078,79.097015,Transport Hub,Katpadi PS,High
+L0076,Velachery Junction,"116, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.035191,80.266068,Public Place,Velachery PS,High
+L0077,Royapuram Market,"13, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.051184,80.226206,Commercial,Royapuram PS,Low
+L0078,Thillai Nagar Junction,"66, Thillai Nagar Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.81952,78.685477,Public Place,Thillai Nagar PS,Medium
+L0079,Tambaram Colony,"80, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.125934,80.289405,Residence,Tambaram PS,Medium
+L0080,KK Nagar Bus Stand,"29, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.910344,78.115924,Transport Hub,KK Nagar PS,Low
+L0081,KK Nagar Market,"111, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.945422,78.109227,Commercial,KK Nagar PS,Low
+L0082,Peelamedu Bus Stand,"133, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.974623,76.994792,Transport Hub,Peelamedu PS,Low
+L0083,Shevapet Lodge,"60, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.65228,78.166561,Lodging,Shevapet PS,Low
+L0084,Gandhi Nagar Lodge,"206, Gandhi Nagar Main Road",Vellore,Vellore,Tamil Nadu,12.963217,79.1721,Lodging,Gandhi Nagar PS,Medium
+L0085,Anna Nagar Industrial Estate,"49, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.905087,78.10881,Industrial,Anna Nagar PS,Low
+L0086,KK Nagar Market,"26, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.954305,78.133019,Commercial,KK Nagar PS,Low
+L0087,Katpadi Bus Stand,"229, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.888566,79.129599,Transport Hub,Katpadi PS,Low
+L0088,Velachery Market,"224, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.103013,80.239195,Commercial,Velachery PS,High
+L0089,Fairlands Junction,"107, Fairlands Main Road",Salem,Salem,Tamil Nadu,11.711257,78.150143,Public Place,Fairlands PS,Low
+L0090,RS Puram Industrial Estate,"142, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.978488,76.90828,Industrial,RS Puram PS,Medium
+L0091,RS Puram Bus Stand,"233, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.035584,76.930275,Transport Hub,RS Puram PS,Low
+L0092,Karanthai Industrial Estate,"78, Karanthai Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.739876,79.169257,Industrial,Karanthai PS,Low
+L0093,Hasthampatti Junction,"179, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.673238,78.139967,Public Place,Hasthampatti PS,High
+L0094,Medical College Rd Bus Stand,"72, Medical College Rd Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.813482,79.164397,Transport Hub,Medical College Rd PS,Medium
+L0095,RS Puram Bus Stand,"111, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.980249,76.977372,Transport Hub,RS Puram PS,Low
+L0096,Woraiyur Colony,"77, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.840123,78.694903,Residence,Woraiyur PS,Low
+L0097,Fairlands Bus Stand,"62, Fairlands Main Road",Salem,Salem,Tamil Nadu,11.625656,78.115192,Transport Hub,Fairlands PS,Low
+L0098,Anna Nagar Colony,"233, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.971275,78.162551,Residence,Anna Nagar PS,High
+L0099,Medical College Rd Colony,"4, Medical College Rd Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.808858,79.131316,Residence,Medical College Rd PS,High
+L0100,Thirunagar Industrial Estate,"144, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.92372,78.119099,Industrial,Thirunagar PS,High
+L0101,RS Puram Market,"176, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.05709,76.989954,Commercial,RS Puram PS,Medium
+L0102,Velachery Bus Stand,"121, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.034663,80.265652,Transport Hub,Velachery PS,Low
+L0103,Melapalayam Colony,"159, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.686569,77.762898,Residence,Melapalayam PS,Low
+L0104,Shevapet Industrial Estate,"93, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.708674,78.140258,Industrial,Shevapet PS,Medium
+L0105,Medical College Rd Colony,"188, Medical College Rd Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.742995,79.125098,Residence,Medical College Rd PS,Medium
+L0106,Royapuram Bus Stand,"231, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.066482,80.258431,Transport Hub,Royapuram PS,High
+L0107,Hasthampatti Bus Stand,"66, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.623403,78.193979,Transport Hub,Hasthampatti PS,Medium
+L0108,T Nagar Lodge,"109, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.128835,80.276215,Lodging,T Nagar PS,Low
+L0109,Velachery Industrial Estate,"181, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.093303,80.221414,Industrial,Velachery PS,High
+L0110,T Nagar Market,"43, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.065622,80.226984,Commercial,T Nagar PS,Medium
+L0111,RS Puram Market,"121, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.997667,76.94009,Commercial,RS Puram PS,Low
+L0112,Woraiyur Market,"95, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.821449,78.720791,Commercial,Woraiyur PS,High
+L0113,Katpadi Market,"114, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.889879,79.147035,Commercial,Katpadi PS,Low
+L0114,Melapalayam Industrial Estate,"3, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.71388,77.772585,Industrial,Melapalayam PS,Low
+L0115,RS Puram Lodge,"85, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.05783,76.993724,Lodging,RS Puram PS,Low
+L0116,Hasthampatti Junction,"46, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.635967,78.099444,Public Place,Hasthampatti PS,Medium
+L0117,Hasthampatti Bus Stand,"131, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.678359,78.119243,Transport Hub,Hasthampatti PS,Medium
+L0118,Velachery Lodge,"157, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.106193,80.296732,Lodging,Velachery PS,High
+L0119,Fairlands Market,"96, Fairlands Main Road",Salem,Salem,Tamil Nadu,11.63294,78.109433,Commercial,Fairlands PS,Low
+L0120,Anna Nagar Industrial Estate,"157, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.954596,78.104633,Industrial,Anna Nagar PS,High
+L0121,Sathuvachari Market,"209, Sathuvachari Main Road",Vellore,Vellore,Tamil Nadu,12.960789,79.166222,Commercial,Sathuvachari PS,Low
+L0122,Srirangam Bus Stand,"124, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.840495,78.724974,Transport Hub,Srirangam PS,Low
+L0123,Gandhipuram Industrial Estate,"141, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.007478,76.938736,Industrial,Gandhipuram PS,Low
+L0124,Royapuram Industrial Estate,"226, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.125081,80.243576,Industrial,Royapuram PS,Medium
+L0125,Peelamedu Colony,"113, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.032428,76.949736,Residence,Peelamedu PS,Low
+L0126,Tambaram Industrial Estate,"187, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.082933,80.238819,Industrial,Tambaram PS,High
+L0127,Srirangam Junction,"93, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.814629,78.690838,Public Place,Srirangam PS,Medium
+L0128,RS Puram Junction,"11, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.030762,77.000005,Public Place,RS Puram PS,Low
+L0129,Katpadi Industrial Estate,"240, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.870874,79.107334,Industrial,Katpadi PS,Low
+L0130,Thillai Nagar Lodge,"127, Thillai Nagar Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.793747,78.73684,Lodging,Thillai Nagar PS,Low
+L0131,Gandhipuram Colony,"93, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.027119,76.990461,Residence,Gandhipuram PS,Low
+L0132,Thirunagar Bus Stand,"202, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.88832,78.098884,Transport Hub,Thirunagar PS,Medium
+L0133,Gandhi Nagar Colony,"40, Gandhi Nagar Main Road",Vellore,Vellore,Tamil Nadu,12.951806,79.111566,Residence,Gandhi Nagar PS,Low
+L0134,Royapuram Market,"83, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.099106,80.30305,Commercial,Royapuram PS,Medium
+L0135,Peelamedu Junction,"44, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.062716,77.005083,Public Place,Peelamedu PS,Low
+L0136,Woraiyur Colony,"231, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.762196,78.687454,Residence,Woraiyur PS,Low
+L0137,Medical College Rd Junction,"184, Medical College Rd Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.79779,79.176136,Public Place,Medical College Rd PS,High
+L0138,Gandhi Nagar Colony,"8, Gandhi Nagar Main Road",Vellore,Vellore,Tamil Nadu,12.888901,79.165046,Residence,Gandhi Nagar PS,Low
+L0139,Hasthampatti Bus Stand,"43, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.682927,78.191149,Transport Hub,Hasthampatti PS,Medium
+L0140,Villapuram Market,"86, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.965187,78.083983,Commercial,Villapuram PS,Low
+L0141,Gandhipuram Bus Stand,"91, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.032825,76.905864,Transport Hub,Gandhipuram PS,Low
+L0142,Palayamkottai Junction,"213, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.762517,77.717405,Public Place,Palayamkottai PS,Medium
+L0143,Thirunagar Bus Stand,"18, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.966816,78.134313,Transport Hub,Thirunagar PS,Low
+L0144,Srirangam Market,"74, Srirangam Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.747978,78.712236,Commercial,Srirangam PS,High
+L0145,Gandhipuram Colony,"33, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.010656,76.93406,Residence,Gandhipuram PS,Low
+L0146,Katpadi Colony,"72, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.951957,79.120894,Residence,Katpadi PS,Low
+L0147,Singanallur Bus Stand,"5, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.010791,76.952444,Transport Hub,Singanallur PS,High
+L0148,Palayamkottai Industrial Estate,"186, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.678907,77.782961,Industrial,Palayamkottai PS,Medium
+L0149,Villapuram Market,"225, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.920607,78.086477,Commercial,Villapuram PS,Low
+L0150,Karanthai Junction,"71, Karanthai Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.785664,79.110163,Public Place,Karanthai PS,Low
+L0151,Shevapet Colony,"163, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.677029,78.120591,Residence,Shevapet PS,Medium
+L0152,Velachery Bus Stand,"154, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.0739,80.244186,Transport Hub,Velachery PS,Low
+L0153,Katpadi Industrial Estate,"213, Katpadi Main Road",Vellore,Vellore,Tamil Nadu,12.92067,79.174397,Industrial,Katpadi PS,Low
+L0154,Velachery Colony,"76, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.044458,80.320274,Residence,Velachery PS,Medium
+L0155,Villapuram Market,"163, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.95856,78.140935,Commercial,Villapuram PS,High
+L0156,Villapuram Market,"22, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.917157,78.15438,Commercial,Villapuram PS,Low
+L0157,Velachery Junction,"9, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.124892,80.272403,Public Place,Velachery PS,Medium
+L0158,KK Nagar Colony,"80, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.954486,78.083946,Residence,KK Nagar PS,Low
+L0159,Villapuram Bus Stand,"49, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.879625,78.099994,Transport Hub,Villapuram PS,Low
+L0160,Guindy Colony,"153, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.043868,80.29389,Residence,Guindy PS,Medium
+L0161,Royapuram Bus Stand,"122, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.125687,80.221957,Transport Hub,Royapuram PS,Low
+L0162,Anna Nagar Junction,"198, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.069017,80.231264,Public Place,Anna Nagar PS,High
+L0163,RS Puram Lodge,"119, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.012719,76.974167,Lodging,RS Puram PS,Low
+L0164,RS Puram Junction,"25, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.999803,76.975172,Public Place,RS Puram PS,Low
+L0165,Peelamedu Lodge,"10, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.042932,76.920602,Lodging,Peelamedu PS,Low
+L0166,Velachery Industrial Estate,"113, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.100028,80.236144,Industrial,Velachery PS,High
+L0167,Peelamedu Junction,"185, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.017659,76.992823,Public Place,Peelamedu PS,Medium
+L0168,Velachery Industrial Estate,"44, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.119778,80.268905,Industrial,Velachery PS,Low
+L0169,KK Nagar Industrial Estate,"51, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.91085,78.115732,Industrial,KK Nagar PS,High
+L0170,Anna Nagar Lodge,"137, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.117361,80.274473,Lodging,Anna Nagar PS,Low
+L0171,T Nagar Market,"177, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.104438,80.238443,Commercial,T Nagar PS,High
+L0172,T Nagar Lodge,"195, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.090827,80.267127,Lodging,T Nagar PS,Medium
+L0173,Villapuram Lodge,"125, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.905196,78.07076,Lodging,Villapuram PS,Low
+L0174,Anna Nagar Industrial Estate,"46, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.908064,78.118128,Industrial,Anna Nagar PS,Low
+L0175,Tambaram Market,"125, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.033352,80.310037,Commercial,Tambaram PS,Medium
+L0176,Palayamkottai Market,"200, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.674771,77.72988,Commercial,Palayamkottai PS,Low
+L0177,Woraiyur Market,"219, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.756294,78.720959,Commercial,Woraiyur PS,Low
+L0178,Melapalayam Junction,"187, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.699293,77.781221,Public Place,Melapalayam PS,Low
+L0179,Velachery Junction,"5, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.114553,80.240921,Public Place,Velachery PS,Medium
+L0180,Villapuram Lodge,"129, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.91921,78.097196,Lodging,Villapuram PS,Low
+L0181,KK Nagar Colony,"164, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.909469,78.12359,Residence,KK Nagar PS,Low
+L0182,Medical College Rd Market,"144, Medical College Rd Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.745801,79.112323,Commercial,Medical College Rd PS,Medium
+L0183,Woraiyur Junction,"232, Woraiyur Main Road",Tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.81777,78.729427,Public Place,Woraiyur PS,Low
+L0184,KK Nagar Market,"31, KK Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.939424,78.112533,Commercial,KK Nagar PS,High
+L0185,Singanallur Junction,"148, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.000175,76.912511,Public Place,Singanallur PS,Low
+L0186,Karanthai Industrial Estate,"111, Karanthai Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.818776,79.134372,Industrial,Karanthai PS,High
+L0187,Anna Nagar Colony,"103, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.932674,78.070435,Residence,Anna Nagar PS,High
+L0188,Town Industrial Estate,"52, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.740893,77.764144,Industrial,Town PS,Low
+L0189,Fairlands Market,"139, Fairlands Main Road",Salem,Salem,Tamil Nadu,11.649152,78.102927,Commercial,Fairlands PS,High
+L0190,Velachery Colony,"214, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.127501,80.223242,Residence,Velachery PS,High
+L0191,Gandhipuram Colony,"45, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.01747,76.96363,Residence,Gandhipuram PS,Medium
+L0192,Thirunagar Bus Stand,"66, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.926074,78.16429,Transport Hub,Thirunagar PS,Low
+L0193,Gandhi Nagar Colony,"167, Gandhi Nagar Main Road",Vellore,Vellore,Tamil Nadu,12.930858,79.121469,Residence,Gandhi Nagar PS,Low
+L0194,RS Puram Market,"178, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.013781,76.909699,Commercial,RS Puram PS,Medium
+L0195,Guindy Industrial Estate,"47, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.069207,80.313195,Industrial,Guindy PS,Medium
+L0196,Hasthampatti Colony,"189, Hasthampatti Main Road",Salem,Salem,Tamil Nadu,11.701503,78.187358,Residence,Hasthampatti PS,Low
+L0197,Anna Nagar Bus Stand,"107, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.960814,78.123473,Transport Hub,Anna Nagar PS,Low
+L0198,Gandhipuram Bus Stand,"127, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.041672,76.990997,Transport Hub,Gandhipuram PS,Low
+L0199,Karanthai Market,"58, Karanthai Main Road",Thanjavur,Thanjavur,Tamil Nadu,10.762067,79.160803,Commercial,Karanthai PS,Low
+L0200,Thirunagar Industrial Estate,"38, Thirunagar Main Road",Madurai,Madurai,Tamil Nadu,9.933137,78.163262,Industrial,Thirunagar PS,Low
+L0201,RS Puram Market,"102, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.999053,76.963009,Commercial,RS Puram PS,Low
+L0202,Peelamedu Junction,"229, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.985432,76.939898,Public Place,Peelamedu PS,High
+L0203,Tambaram Lodge,"33, Tambaram Main Road",Chennai,Chennai,Tamil Nadu,13.042158,80.318209,Lodging,Tambaram PS,High
+L0204,Villapuram Market,"216, Villapuram Main Road",Madurai,Madurai,Tamil Nadu,9.943257,78.147391,Commercial,Villapuram PS,Low
+L0205,Shevapet Market,"96, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.630175,78.16404,Commercial,Shevapet PS,Medium
+L0206,Anna Nagar Junction,"100, Anna Nagar Main Road",Madurai,Madurai,Tamil Nadu,9.965296,78.167001,Public Place,Anna Nagar PS,High
+L0207,Guindy Lodge,"153, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.128628,80.226622,Lodging,Guindy PS,Low
+L0208,Palayamkottai Market,"71, Palayamkottai Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.677944,77.746844,Commercial,Palayamkottai PS,Medium
+L0209,Royapuram Colony,"198, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.095555,80.267811,Residence,Royapuram PS,Medium
+L0210,Anna Nagar Colony,"98, Anna Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.116498,80.246245,Residence,Anna Nagar PS,Medium
+L0211,Shevapet Lodge,"222, Shevapet Main Road",Salem,Salem,Tamil Nadu,11.650555,78.182936,Lodging,Shevapet PS,Medium
+L0212,Town Lodge,"85, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.705865,77.79033,Lodging,Town PS,High
+L0213,Guindy Bus Stand,"144, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.093364,80.277262,Transport Hub,Guindy PS,Medium
+L0214,Singanallur Bus Stand,"184, Singanallur Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.041231,76.94053,Transport Hub,Singanallur PS,Medium
+L0215,Peelamedu Colony,"75, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.058867,76.98599,Residence,Peelamedu PS,Medium
+L0216,Guindy Industrial Estate,"68, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.109561,80.236759,Industrial,Guindy PS,Medium
+L0217,Guindy Market,"82, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.115568,80.23083,Commercial,Guindy PS,Medium
+L0218,Melapalayam Bus Stand,"230, Melapalayam Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.700046,77.722622,Transport Hub,Melapalayam PS,Low
+L0219,Gandhipuram Market,"24, Gandhipuram Main Road",Coimbatore,Coimbatore,Tamil Nadu,10.975854,76.965597,Commercial,Gandhipuram PS,High
+L0220,Peelamedu Lodge,"146, Peelamedu Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.063875,76.938184,Lodging,Peelamedu PS,Low
+L0221,T Nagar Market,"113, T Nagar Main Road",Chennai,Chennai,Tamil Nadu,13.09749,80.242297,Commercial,T Nagar PS,Low
+L0222,Town Lodge,"103, Town Main Road",Tirunelveli,Tirunelveli,Tamil Nadu,8.726626,77.79556,Lodging,Town PS,High
+L0223,RS Puram Junction,"221, RS Puram Main Road",Coimbatore,Coimbatore,Tamil Nadu,11.049545,76.976043,Public Place,RS Puram PS,Medium
+L0224,Royapuram Junction,"27, Royapuram Main Road",Chennai,Chennai,Tamil Nadu,13.071885,80.288866,Public Place,Royapuram PS,Low
+L0225,Velachery Junction,"2, Velachery Main Road",Chennai,Chennai,Tamil Nadu,13.129209,80.298857,Public Place,Velachery PS,Low
+L0226,Guindy Junction,"165, Guindy Main Road",Chennai,Chennai,Tamil Nadu,13.048834,80.230468,Public Place,Guindy PS,Low

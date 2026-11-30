@@ -1,0 +1,7 @@
+SURVEILLANCE REPORT SUR0003  Case: C0003
+Subject: P0002  Date: 2026-01-30 16:55
+Location: L0001  Officer: OFF009  Source: Field Officer
+Confidence: Low  Status: Verified
+
+OBSERVATION:
+Subject Divya Kumar seen in conversation with Karthik Gounder (P0009) near the lodging entrance.

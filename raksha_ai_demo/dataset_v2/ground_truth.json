@@ -1,0 +1,298 @@
+{
+  "networks": [
+    {
+      "id": "N1",
+      "type": "human_trafficking_ring",
+      "member_person_ids": [
+        "P0001",
+        "P0002",
+        "P0003",
+        "P0004",
+        "P0005",
+        "P0006"
+      ],
+      "kingpin": "P0001",
+      "financier": "P0002",
+      "shared_burner_phone": "9154303911",
+      "hawala_account": "ACC7182278248",
+      "safehouse_location_ids": [
+        "L0001",
+        "L0002",
+        "L0003",
+        "L0004",
+        "L0005"
+      ],
+      "vehicle_ids": [
+        "V0001",
+        "V0002"
+      ],
+      "case_ids": [
+        "C0001",
+        "C0002",
+        "C0003"
+      ],
+      "profile_ids": [
+        "SM0001",
+        "SM0002",
+        "SM0003",
+        "SM0004",
+        "SM0005",
+        "SM0006"
+      ]
+    },
+    {
+      "id": "N2",
+      "type": "vehicle_theft_gang",
+      "member_person_ids": [
+        "P0007",
+        "P0008",
+        "P0009",
+        "P0010",
+        "P0011"
+      ],
+      "leader": "P0007",
+      "vehicle_ids": [
+        "V0003",
+        "V0004",
+        "V0005"
+      ],
+      "case_ids": [
+        "C0004",
+        "C0005",
+        "C0006"
+      ],
+      "profile_ids": [
+        "SM0007",
+        "SM0008",
+        "SM0009",
+        "SM0010",
+        "SM0011"
+      ]
+    }
+  ],
+  "bridge": {
+    "person_id": "P0009",
+    "connects": [
+      "N2",
+      "N1"
+    ],
+    "mechanism": "P0009 has repeated CDR calls to financier P0002 and one transfer into hawala account ACC7182278248",
+    "social_mention": "SM0009 mentions SM0002"
+  },
+  "alias_pairs": [
+    {
+      "person_id": "P0001",
+      "canonical": "Senthil Kumar",
+      "alias": "Senthil Kumaar"
+    },
+    {
+      "person_id": "P0003",
+      "canonical": "Selvi Reddy",
+      "alias": "Selvi"
+    },
+    {
+      "person_id": "P0004",
+      "canonical": "Divya Rani",
+      "alias": "Divya Rani"
+    },
+    {
+      "person_id": "P0005",
+      "canonical": "Farook Selvam",
+      "alias": "F. Selvam"
+    },
+    {
+      "person_id": "P0006",
+      "canonical": "Anitha Subramani",
+      "alias": "Anitha"
+    },
+    {
+      "person_id": "P0007",
+      "canonical": "Prakash Raj",
+      "alias": "P. Raj"
+    },
+    {
+      "person_id": "P0008",
+      "canonical": "Imran Gounder",
+      "alias": "I. Gounder"
+    },
+    {
+      "person_id": "P0010",
+      "canonical": "Lakshmi Reddy",
+      "alias": "Lakshmi"
+    },
+    {
+      "person_id": "P0011",
+      "canonical": "Kavitha Naidu",
+      "alias": "K. Naidu"
+    },
+    {
+      "person_id": "P0244",
+      "canonical": "Ramesh Reddy",
+      "alias": "Ramesh Reddy"
+    },
+    {
+      "person_id": "P0136",
+      "canonical": "Manoj Pillai",
+      "alias": "Manoj"
+    },
+    {
+      "person_id": "P0251",
+      "canonical": "Arun Kumar",
+      "alias": "Arun"
+    },
+    {
+      "person_id": "P0388",
+      "canonical": "Divya Raj",
+      "alias": "Divya"
+    },
+    {
+      "person_id": "P0022",
+      "canonical": "Divya Khan",
+      "alias": "Divya"
+    },
+    {
+      "person_id": "P0347",
+      "canonical": "Anitha Pandian",
+      "alias": "A. Pandian"
+    },
+    {
+      "person_id": "P0325",
+      "canonical": "Farook Rani",
+      "alias": "F. Rani"
+    },
+    {
+      "person_id": "P0316",
+      "canonical": "Rajesh Fernandes",
+      "alias": "R. Fernandes"
+    },
+    {
+      "person_id": "P0041",
+      "canonical": "Arun Devi",
+      "alias": "Arun"
+    },
+    {
+      "person_id": "P0168",
+      "canonical": "Naveen Fernandes",
+      "alias": "N. Fernandes"
+    },
+    {
+      "person_id": "P0208",
+      "canonical": "Vijay Kumar",
+      "alias": "Vijay"
+    },
+    {
+      "person_id": "P0392",
+      "canonical": "Manoj Pandian",
+      "alias": "Manoj"
+    },
+    {
+      "person_id": "P0165",
+      "canonical": "Joseph Pillai",
+      "alias": "Joseph Pillai"
+    },
+    {
+      "person_id": "P0350",
+      "canonical": "Deepa Chettiar",
+      "alias": "Deepa Chettiar"
+    },
+    {
+      "person_id": "P0413",
+      "canonical": "Dinesh Pillai",
+      "alias": "D. Pillai"
+    },
+    {
+      "person_id": "P0158",
+      "canonical": "Deepa Devi",
+      "alias": "Deepa"
+    },
+    {
+      "person_id": "P0204",
+      "canonical": "Yasmin Khan",
+      "alias": "Y. Khan"
+    },
+    {
+      "person_id": "P0077",
+      "canonical": "Stephen Reddy",
+      "alias": "S. Reddy"
+    },
+    {
+      "person_id": "P0296",
+      "canonical": "Selvi Murthy",
+      "alias": "Selvi"
+    }
+  ],
+  "seed": 42,
+  "social_profiles": {
+    "SM0001": "P0001",
+    "SM0002": "P0002",
+    "SM0003": "P0003",
+    "SM0004": "P0004",
+    "SM0005": "P0005",
+    "SM0006": "P0006",
+    "SM0007": "P0007",
+    "SM0008": "P0008",
+    "SM0009": "P0009",
+    "SM0010": "P0010",
+    "SM0011": "P0011",
+    "SM0012": "P0082",
+    "SM0013": "P0364",
+    "SM0014": "P0324",
+    "SM0015": "P0153",
+    "SM0016": "P0185",
+    "SM0017": "P0270",
+    "SM0018": "P0131",
+    "SM0019": "P0223",
+    "SM0020": "P0049",
+    "SM0021": "P0286",
+    "SM0022": "P0360",
+    "SM0023": "P0423",
+    "SM0024": "P0274",
+    "SM0025": "P0369",
+    "SM0026": "P0110",
+    "SM0027": "P0237",
+    "SM0028": "P0161",
+    "SM0029": "P0171",
+    "SM0030": "P0289",
+    "SM0031": "P0301",
+    "SM0032": "P0097",
+    "SM0033": "P0109",
+    "SM0034": "P0400",
+    "SM0035": "P0329",
+    "SM0036": "P0205",
+    "SM0037": "P0031",
+    "SM0038": "P0156",
+    "SM0039": "P0078",
+    "SM0040": "P0149",
+    "SM0041": "P0148",
+    "SM0042": "P0178",
+    "SM0043": "P0014",
+    "SM0044": "P0105",
+    "SM0045": "P0191",
+    "SM0046": "P0211",
+    "SM0047": "P0266",
+    "SM0048": "P0339",
+    "SM0049": "P0043",
+    "SM0050": "P0091",
+    "SM0051": "P0073",
+    "SM0052": "P0257",
+    "SM0053": "P0427",
+    "SM0054": "P0276",
+    "SM0055": "P0100",
+    "SM0056": "P0328",
+    "SM0057": "P0182",
+    "SM0058": "P0416",
+    "SM0059": "P0312",
+    "SM0060": "P0296",
+    "SM0061": "P0291",
+    "SM0062": "P0048",
+    "SM0063": "P0215",
+    "SM0064": "P0067",
+    "SM0065": "P0382",
+    "SM0066": "P0013",
+    "SM0067": "P0236",
+    "SM0068": "P0381",
+    "SM0069": "P0222",
+    "SM0070": "P0118",
+    "SM0071": "P0403"
+  }
+}
