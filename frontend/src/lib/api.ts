@@ -11,7 +11,10 @@
  * browser can call it directly with no proxy layer needed.
  */
 
-const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000";
+export const API_BASE = (import.meta.env.VITE_API_BASE || "http://localhost:8000").replace(/\/$/, "");
+
+/** Ledger blocks for every case, newest last. */
+export const getFullLedger = () => request<{ total_blocks: number; blocks: LedgerBlock[] }>("/ledger");
 
 async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {

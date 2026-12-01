@@ -160,8 +160,8 @@ export default function ReportGenerator() {
         <div className="flex items-center space-x-3">
           {mode === 'preview' ? (
             <>
-              <button className="px-4 py-2 border border-base-border text-base-muted hover:text-base-text hover:bg-base-elevated text-sm font-semibold rounded transition-colors">EDIT FINDINGS</button>
-              <button onClick={handleFinalize} className="px-4 py-2 bg-base-critical text-white hover:bg-red-600 text-sm font-semibold rounded transition-colors shadow-sm">GENERATE FINAL PDF</button>
+              <button className="press px-4 py-2 border border-base-border text-base-muted hover:text-base-text hover:bg-base-elevated text-sm font-semibold rounded transition-colors">EDIT FINDINGS</button>
+              <button onClick={handleFinalize} className="px-4 py-2 bg-base-accent text-base-on-accent hover:brightness-110 text-sm font-semibold rounded transition-colors shadow-sm">GENERATE FINAL PDF</button>
             </>
           ) : (
             <>
@@ -169,7 +169,7 @@ export default function ReportGenerator() {
                 {integrityVerified ? <Check className="w-4 h-4" /> : <ShieldCheck className="w-4 h-4" />}
                 <span>{integrityVerified ? 'INTEGRITY VERIFIED' : 'VERIFY INTEGRITY'}</span>
               </button>
-              <button onClick={handlePrint} className="px-4 py-2 bg-base-critical text-white hover:bg-red-600 text-sm font-semibold rounded transition-colors shadow-sm flex items-center space-x-2">
+              <button onClick={handlePrint} className="px-4 py-2 bg-base-accent text-base-on-accent hover:brightness-110 text-sm font-semibold rounded transition-colors shadow-sm flex items-center space-x-2">
                 <Download className="w-4 h-4" />
                 <span>DOWNLOAD PDF</span>
               </button>
@@ -183,7 +183,7 @@ export default function ReportGenerator() {
         {/* Header */}
         <div className="border-b-4 border-gray-900 p-12 pb-8">
           <div className="text-center mb-8">
-            <h1 className="text-3xl font-black tracking-widest uppercase text-gray-900">Criminal Network Intelligence</h1>
+            <h1 className="text-3xl font-semibold tracking-widest uppercase text-gray-900">Criminal Network Intelligence</h1>
             <h2 className="text-xl font-bold tracking-widest text-red-700 mt-2">AI-POWERED GRAPH ANALYSIS REPORT</h2>
           </div>
           
@@ -201,9 +201,9 @@ export default function ReportGenerator() {
 
         <div className="p-12 pt-8 space-y-10">
           
-          <section><h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">1. Executive Summary</h3><p className="text-gray-800 leading-relaxed text-sm">{reportData.executive_summary}</p></section>
+          <section><h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">1. Executive Summary</h3><p className="text-gray-800 leading-relaxed text-sm">{reportData.executive_summary}</p></section>
 
-          <section className="print:break-inside-avoid"><h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">2. Data Sources Analyzed</h3>
+          <section className="print:break-inside-avoid"><h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">2. Data Sources Analyzed</h3>
             <table className="w-full text-left text-sm border-collapse">
               <thead><tr className="bg-gray-100"><th className="p-2 font-bold">Source ID</th><th className="p-2 font-bold">Type</th><th className="p-2 font-bold text-right">Records</th><th className="p-2 font-bold text-center">Status</th></tr></thead>
               <tbody className="divide-y divide-gray-200">
@@ -214,13 +214,13 @@ export default function ReportGenerator() {
             </table>
           </section>
 
-          <section className="print:break-inside-avoid"><h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">3. Extracted Entities</h3>
+          <section className="print:break-inside-avoid"><h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">3. Extracted Entities</h3>
             <div className="grid grid-cols-5 gap-4 mb-4">
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">People</p><p className="text-xl font-black">{reportData.entity_summary.people}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Orgs</p><p className="text-xl font-black">{reportData.entity_summary.organizations}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Phones</p><p className="text-xl font-black">{reportData.entity_summary.phones}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Vehicles</p><p className="text-xl font-black">{reportData.entity_summary.vehicles}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Cases</p><p className="text-xl font-black">{reportData.entity_summary.cases}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">People</p><p className="text-xl font-semibold">{reportData.entity_summary.people}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Orgs</p><p className="text-xl font-semibold">{reportData.entity_summary.organizations}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Phones</p><p className="text-xl font-semibold">{reportData.entity_summary.phones}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Vehicles</p><p className="text-xl font-semibold">{reportData.entity_summary.vehicles}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Cases</p><p className="text-xl font-semibold">{reportData.entity_summary.cases}</p></div>
             </div>
             <table className="w-full text-left text-sm border-collapse">
               <thead><tr className="bg-gray-100"><th className="p-2 font-bold">ID</th><th className="p-2 font-bold">Name</th><th className="p-2 font-bold">Type</th><th className="p-2 font-bold text-right">Conf</th><th className="p-2 font-bold text-right">Conns</th></tr></thead>
@@ -233,13 +233,13 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">4. Entity Resolution</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">4. Entity Resolution</h3>
             <p className="text-sm text-gray-600 italic">No entity-resolution result was available for this analysis.</p>
           </section>
 
           {graphSnapshot && (
             <section className="print:break-inside-avoid">
-              <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">5. Network Graph Overview</h3>
+              <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">5. Network Graph Overview</h3>
               <div className="border border-gray-300 rounded overflow-hidden">
                 <img src={graphSnapshot} alt="Network Graph Visualization" className="w-full h-auto" />
               </div>
@@ -247,18 +247,18 @@ export default function ReportGenerator() {
           )}
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">6. Network Statistics</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">6. Network Statistics</h3>
             <div className="grid grid-cols-5 gap-4">
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Nodes</p><p className="text-xl font-black">{reportData.network_stats.total_nodes}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Edges</p><p className="text-xl font-black">{reportData.network_stats.total_edges}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Density</p><p className="text-xl font-black">{reportData.network_stats.density}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Avg Degree</p><p className="text-xl font-black">{reportData.network_stats.avg_degree}</p></div>
-              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Communities</p><p className="text-xl font-black">{reportData.network_stats.communities}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Nodes</p><p className="text-xl font-semibold">{reportData.network_stats.total_nodes}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Edges</p><p className="text-xl font-semibold">{reportData.network_stats.total_edges}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Density</p><p className="text-xl font-semibold">{reportData.network_stats.density}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Avg Degree</p><p className="text-xl font-semibold">{reportData.network_stats.avg_degree}</p></div>
+              <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center"><p className="text-[10px] text-gray-500 uppercase font-bold mb-1">Communities</p><p className="text-xl font-semibold">{reportData.network_stats.communities}</p></div>
             </div>
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">7. Key Network Actors</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">7. Key Network Actors</h3>
             <div className="space-y-4">
               {reportData.key_actors.map((actor: any, idx: number) => (
                 <div key={idx} className="bg-gray-50 border border-gray-200 p-4 rounded relative">
@@ -277,7 +277,7 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">9. Network Communities</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">9. Network Communities</h3>
             <div className="grid grid-cols-2 gap-4">
               {reportData.communities.map((c: any) => (
                 <div key={c.id} className="border border-gray-200 p-4 rounded text-sm">
@@ -291,7 +291,7 @@ export default function ReportGenerator() {
           </section>
           
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">10. Relationship Analysis</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">10. Relationship Analysis</h3>
             <div className="mb-4 flex flex-wrap gap-2 text-xs">
               {Object.entries(reportData.relationships.summary).map(([key, count]: any) => (
                 <div key={key} className="bg-gray-100 px-3 py-1 rounded font-mono"><strong>{key}:</strong> {count}</div>
@@ -308,12 +308,12 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">11. Shortest-Path Analysis</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">11. Shortest-Path Analysis</h3>
             <p className="text-sm text-gray-600 italic">No specific shortest-path investigation was requested.</p>
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">12. Detected Patterns</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">12. Detected Patterns</h3>
             {reportData.patterns.map((p: any) => (
               <div key={p.id} className="border border-red-200 bg-red-50 p-4 rounded mb-4 text-sm">
                 <div className="flex justify-between font-bold mb-2 text-red-900"><span>Pattern {p.id}: {p.type}</span><span>Score: {p.score}/100</span></div>
@@ -325,12 +325,12 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">13. Financial Network Analysis</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">13. Financial Network Analysis</h3>
             <p className="text-sm text-gray-600 italic">Financial network analysis was not performed because no financial transaction dataset was included.</p>
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">14. Cross-Case Connections</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">14. Cross-Case Connections</h3>
             {reportData.cross_case.map((cc: any, idx: number) => (
                <div key={idx} className="border border-gray-200 p-4 rounded text-sm mb-4 bg-gray-50">
                   <div className="flex justify-between items-center font-bold font-mono">
@@ -348,7 +348,7 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-             <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">16. Evidence Mapping & Integrity</h3>
+             <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">16. Evidence Mapping & Integrity</h3>
              <div className="space-y-4 text-sm">
                 {reportData.evidence.map((ev: any, idx: number) => {
                   const integrity = reportData.integrity.find((i: any) => i.id === ev.id);
@@ -379,7 +379,7 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">17. AI-Generated Insights</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">17. AI-Generated Insights</h3>
             <div className="space-y-4">
                {reportData.insights.map((insight: any, idx: number) => (
                  <div key={idx} className="bg-blue-50 border border-blue-200 p-4 rounded">
@@ -394,7 +394,7 @@ export default function ReportGenerator() {
           </section>
           
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">18. Investigative Priorities</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">18. Investigative Priorities</h3>
             <div className="space-y-4">
                {reportData.priorities.map((pri: any, idx: number) => (
                  <div key={idx} className="border-l-4 border-red-600 bg-gray-50 p-4 rounded">
@@ -411,7 +411,7 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">19. Investigator Review</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">19. Investigator Review</h3>
             <div className="border border-gray-200 p-6 rounded bg-gray-50">
               <p className="text-sm text-gray-600 mb-4 italic">
                 The findings within this AI-generated report require validation by the assigned investigator.
@@ -423,9 +423,9 @@ export default function ReportGenerator() {
                     <p className="font-semibold text-sm mb-2 text-gray-800">Finding: {insight.observation}</p>
                     {mode === 'preview' ? (
                       <div className="flex space-x-2 mt-2">
-                        <button className="px-3 py-1 bg-white text-green-700 border border-green-200 rounded text-xs font-bold shadow-sm hover:bg-green-50">ACCEPT</button>
-                        <button className="px-3 py-1 bg-white text-red-700 border border-red-200 rounded text-xs font-bold shadow-sm hover:bg-red-50">REJECT</button>
-                        <button className="px-3 py-1 bg-white text-yellow-700 border border-yellow-200 rounded text-xs font-bold shadow-sm hover:bg-yellow-50">REQUIRES REVIEW</button>
+                        <button className="press px-3 py-1 bg-white text-green-700 border border-green-200 rounded text-xs font-bold shadow-sm hover:bg-green-50">ACCEPT</button>
+                        <button className="press px-3 py-1 bg-white text-red-700 border border-red-200 rounded text-xs font-bold shadow-sm hover:bg-red-50">REJECT</button>
+                        <button className="press px-3 py-1 bg-white text-yellow-700 border border-yellow-200 rounded text-xs font-bold shadow-sm hover:bg-yellow-50">REQUIRES REVIEW</button>
                       </div>
                     ) : (
                       <div className="flex space-x-4 mt-2">
@@ -450,7 +450,7 @@ export default function ReportGenerator() {
           </section>
 
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">20. Limitations</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">20. Limitations</h3>
             <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
               {reportData.limitations.map((limit: string, i: number) => (
                 <li key={i}>{limit}</li>
@@ -459,7 +459,7 @@ export default function ReportGenerator() {
           </section>
           
           <section className="print:break-inside-avoid">
-            <h3 className="text-lg font-black uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">21. Analytical Conclusion</h3>
+            <h3 className="text-lg font-semibold uppercase tracking-widest border-b-2 border-gray-200 pb-2 mb-4">21. Analytical Conclusion</h3>
             <p className="text-sm text-gray-800 leading-relaxed bg-gray-50 p-4 border-l-4 border-gray-400">
               {reportData.conclusion}
             </p>

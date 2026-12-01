@@ -20,15 +20,16 @@ import ReportGenerator from './pages/ReportGenerator';
 import { SettingsPage } from './pages/Placeholders';
 import Login from './pages/Login';
 import Profile from './pages/Profile';
+import WakingScreen from './components/WakingScreen';
 
 // Protected Route Wrapper
 const ProtectedRoute = () => {
-  const { isAuthenticated, isLoading } = useAuth();
-  
-  if (isLoading) {
-    return <div className="min-h-screen bg-base-bg flex items-center justify-center text-base-muted">Loading secure session...</div>;
+  const { isAuthenticated, status, retry } = useAuth();
+
+  if (status !== 'ready') {
+    return <WakingScreen status={status} onRetry={retry} />;
   }
-  
+
   return isAuthenticated ? <Outlet /> : <Navigate to="/login" replace />;
 };
 

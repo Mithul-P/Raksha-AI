@@ -21,3 +21,4 @@ python-docx
 #   offline demo laptop) -- so the app never breaks mid-demo. Check
 #   GET /system/backend to see which one is actually serving requests.
 
+PyJWT>=2.8

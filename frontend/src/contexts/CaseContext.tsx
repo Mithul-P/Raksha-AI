@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, ReactNode } from 'react';
 import { CaseSummary, getCases } from '../lib/api';
+import { useAuth } from './AuthContext';
 
 interface CaseContextType {
   cases: CaseSummary[];
@@ -18,7 +19,7 @@ const LAST_CASE_KEY = 'raksha_selected_case_id';
 export function CaseProvider({ children }: { children: ReactNode }) {
   const [cases, setCases] = useState<CaseSummary[]>([]);
   const [selectedCaseId, setSelectedCaseId] = useState<string | null>(
-    () => localStorage.getItem(LAST_CASE_KEY)
+    () => { try { return localStorage.getItem(LAST_CASE_KEY); } catch { return null; } }
   );
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -40,13 +41,16 @@ export function CaseProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
+  // Wait until the auth check has reached the backend, so a sleeping
+  // server is woken once (by the auth check) instead of failing here.
+  const { status } = useAuth();
   useEffect(() => {
-    refreshCases();
-  }, [refreshCases]);
+    if (status === 'ready') refreshCases();
+  }, [refreshCases, status]);
 
   const selectCase = (caseId: string) => {
     setSelectedCaseId(caseId);
-    localStorage.setItem(LAST_CASE_KEY, caseId);
+    try { localStorage.setItem(LAST_CASE_KEY, caseId); } catch { /* storage blocked */ }
   };
 
   const selectedCase = cases.find(c => c.case_id === selectedCaseId) || null;

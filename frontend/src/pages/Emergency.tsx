@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { API_BASE } from '../lib/api';
 
 export default function Emergency() {
   const [cases, setCases] = useState<any[]>([]);
@@ -15,14 +16,14 @@ export default function Emergency() {
   const { getToken } = useAuth();
 
   useEffect(() => {
-    fetch('/api/emergency/cases', {
+    fetch(API_BASE + '/api/emergency/cases', {
       headers: { 'Authorization': `Bearer ${getToken()}` }
     })
       .then(res => res.json())
       .then(data => setCases(data))
       .catch(err => console.error(err));
 
-    fetch('/api/emergency/alerts', {
+    fetch(API_BASE + '/api/emergency/alerts', {
       headers: { 'Authorization': `Bearer ${getToken()}` }
     })
       .then(res => res.json())
@@ -41,30 +42,30 @@ export default function Emergency() {
       </div>
       <div className="flex items-center justify-between border-b border-base-border pb-4">
         <div>
-          <h2 className="text-xl font-black text-base-text uppercase tracking-widest flex items-center">
+          <h2 className="text-xl font-semibold text-base-text uppercase tracking-widest flex items-center">
             <Siren className="w-6 h-6 text-base-critical mr-2" /> RAKSHA EMERGENCY AGENT
           </h2>
           <p className="text-sm text-base-muted mt-1">24-Hour Critical Investigation & Alerting</p>
         </div>
         <button 
           onClick={() => setIsUploading(true)}
-          className="px-4 py-2 bg-base-critical text-white text-xs font-bold uppercase rounded shadow-sm hover:bg-red-600 flex items-center transition-colors"
+          className="px-4 py-2 bg-base-accent text-base-on-accent text-xs font-semibold uppercase rounded hover:brightness-110 flex items-center transition-colors"
         >
           <Upload className="w-4 h-4 mr-2" /> New Emergency Case
         </button>
       </div>
 
-      <div className="flex-1 overflow-auto flex space-x-6 custom-scrollbar pb-6">
+      <div className="flex-1 overflow-auto flex space-x-6  pb-6">
         
         {/* Cases Column */}
         <div className="w-2/3 flex flex-col space-y-4">
-           <h3 className="text-xs font-black text-base-text uppercase tracking-widest flex items-center">
+           <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest flex items-center">
              <Activity className="w-4 h-4 mr-2 text-base-accent" /> Active Emergency Cases
            </h3>
            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {cases.map(c => (
-                <div key={c.id} className="bg-base-card border border-base-border rounded flex flex-col shadow-sm cursor-pointer hover:border-base-critical transition-colors" onClick={() => setSelectedCase(c)}>
-                   <div className={`p-3 border-t-4 ${c.status === 'CRITICAL' ? 'border-t-base-critical' : 'border-t-base-warning'} border-b border-base-border flex justify-between items-center bg-base-elevated`}>
+                <div key={c.id} className="bg-base-card border border-base-border rounded flex flex-col shadow-sm cursor-pointer hover:border-base-accent transition-colors" onClick={() => setSelectedCase(c)}>
+                   <div className={`p-3 ${c.status === 'CRITICAL' ? '' : ''} border-b border-base-border flex justify-between items-center bg-base-elevated`}>
                       <div>
                         <p className="text-[10px] text-base-muted uppercase font-bold tracking-widest">{c.case_id}</p>
                         <h3 className="text-sm font-bold text-base-text">{c.type}</h3>
@@ -81,7 +82,7 @@ export default function Emergency() {
                          </div>
                          <div className="text-right">
                            <p className="text-[10px] text-base-muted uppercase font-bold">Risk Score</p>
-                           <p className={`font-black text-lg ${c.score >= 90 ? 'text-base-critical' : 'text-base-warning'}`}>{c.score}/100</p>
+                           <p className={`font-semibold text-lg ${c.score >= 90 ? 'text-base-critical' : 'text-base-warning'}`}>{c.score}/100</p>
                          </div>
                       </div>
                       <div className="bg-base-bg p-3 rounded border border-base-border">
@@ -102,7 +103,7 @@ export default function Emergency() {
 
         {/* Alerts Column */}
         <div className="w-1/3 flex flex-col space-y-4">
-           <h3 className="text-xs font-black text-base-text uppercase tracking-widest flex items-center">
+           <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest flex items-center">
              <ShieldAlert className="w-4 h-4 mr-2 text-base-critical" /> Alert Center
            </h3>
            <div className="space-y-4">
@@ -139,7 +140,7 @@ export default function Emergency() {
               <button onClick={() => setIsUploading(false)} className="absolute top-4 right-4 text-base-muted hover:text-base-text">
                 <X className="w-5 h-5" />
               </button>
-              <h3 className="text-lg font-black text-base-text uppercase tracking-widest mb-2 flex items-center">
+              <h3 className="text-lg font-semibold text-base-text uppercase tracking-widest mb-2 flex items-center">
                  <Siren className="w-5 h-5 text-base-critical mr-2"/> New Emergency Case
               </h3>
               <p className="text-sm text-base-muted mb-6">Upload FIR, missing person report, or witness statement. AI will extract entities and begin cross-case analysis automatically.</p>
@@ -148,12 +149,12 @@ export default function Emergency() {
                  <Upload className="w-8 h-8 text-base-muted mx-auto mb-3" />
                  <p className="text-sm font-semibold text-base-text mb-1">Drag and drop documents here</p>
                  <p className="text-xs text-base-muted">Supports PDF, JPG, PNG (OCR enabled)</p>
-                 <button className="mt-4 px-4 py-2 bg-base-elevated border border-base-border text-xs font-bold text-base-text uppercase rounded hover:bg-base-border transition-colors">
+                 <button className="press mt-4 px-4 py-2 bg-base-elevated border border-base-border text-xs font-bold text-base-text uppercase rounded hover:bg-base-border transition-colors">
                    Browse Files
                  </button>
               </div>
               
-              <button onClick={() => setIsUploading(false)} className="w-full py-3 bg-base-critical text-white text-sm font-bold uppercase rounded hover:bg-red-600 transition-colors">
+              <button onClick={() => setIsUploading(false)} className="w-full py-3 bg-base-critical text-white text-sm font-bold uppercase rounded hover:brightness-110 transition-colors">
                 Initialize Emergency Agent
               </button>
            </div>
@@ -193,7 +194,7 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
           </button>
           <div className="h-5 w-px bg-base-border"></div>
           <div>
-            <h2 className="text-lg font-black text-base-text uppercase tracking-widest flex items-center">
+            <h2 className="text-lg font-semibold text-base-text uppercase tracking-widest flex items-center">
               <Siren className={`w-5 h-5 mr-2 ${emergencyCase.status === 'CRITICAL' ? 'text-base-critical' : 'text-base-warning'}`} />
               {emergencyCase.case_id} — {emergencyCase.type}
             </h2>
@@ -201,7 +202,7 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
           </div>
         </div>
         <div className="flex space-x-2">
-           <button className="px-3 py-1.5 border border-base-border text-base-muted hover:text-base-text hover:bg-base-elevated text-xs font-bold rounded uppercase">
+           <button className="press px-3 py-1.5 border border-base-border text-base-muted hover:text-base-text hover:bg-base-elevated text-xs font-bold rounded uppercase">
              Acknowledge Alerts
            </button>
         </div>
@@ -210,18 +211,18 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
       <div className="flex-1 flex overflow-hidden mt-4 space-x-6">
         
         {/* Left: Score & Factors */}
-        <div className="w-1/4 shrink-0 overflow-y-auto space-y-6 pr-2 custom-scrollbar">
+        <div className="w-1/4 shrink-0 overflow-y-auto space-y-6 pr-2 ">
           
           <div className="bg-base-card border border-base-border rounded p-6 text-center">
              <p className="text-[10px] font-bold text-base-muted uppercase tracking-widest mb-2">Emergency Score</p>
-             <div className="text-5xl font-black text-base-critical mb-2">{emergencyCase.score}</div>
+             <div className="text-5xl font-semibold text-base-critical mb-2">{emergencyCase.score}</div>
              <div className="inline-block px-3 py-1 bg-base-critical/20 text-base-critical border border-base-critical/30 rounded-sm text-xs font-bold uppercase tracking-widest">
                {emergencyCase.status}
              </div>
           </div>
 
           <div className="bg-base-card border border-base-border rounded p-4">
-             <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2 flex items-center">
+             <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2 flex items-center">
                <Activity className="w-4 h-4 mr-2 text-base-accent" /> Why is this critical?
              </h3>
              <ul className="space-y-2">
@@ -235,7 +236,7 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
           </div>
 
           <div className="bg-base-card border border-base-border rounded p-4">
-             <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2 flex items-center">
+             <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2 flex items-center">
                <ShieldAlert className="w-4 h-4 mr-2 text-base-critical" /> Active Alerts
              </h3>
              <div className="space-y-3">
@@ -265,14 +266,14 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
              </button>
            </div>
            
-           <div className="flex-1 overflow-auto custom-scrollbar">
+           <div className="flex-1 overflow-auto ">
              {activeTab === 'timeline' && (
                 <div className="space-y-6">
                   {/* Timer Header */}
                   <div className="bg-base-card border border-base-border rounded p-4 flex items-center justify-between">
                     <div>
                       <p className="text-[10px] font-bold text-base-muted uppercase">Time Elapsed</p>
-                      <p className="text-xl font-black text-base-text">{emergencyCase.time_elapsed_hours} Hours</p>
+                      <p className="text-xl font-semibold text-base-text">{emergencyCase.time_elapsed_hours} Hours</p>
                     </div>
                     <div className="flex-1 px-8">
                        <div className="w-full bg-base-elevated rounded-full h-2 overflow-hidden relative">
@@ -287,13 +288,13 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
                     </div>
                     <div className="text-right">
                       <p className="text-[10px] font-bold text-base-muted uppercase">Remaining</p>
-                      <p className="text-xl font-black text-base-critical">{emergencyCase.time_remaining_hours} Hours</p>
+                      <p className="text-xl font-semibold text-base-critical">{emergencyCase.time_remaining_hours} Hours</p>
                     </div>
                   </div>
 
                   {/* Timeline Events */}
                   <div className="bg-base-card border border-base-border rounded p-6">
-                     <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-6">Event Log</h3>
+                     <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-6">Event Log</h3>
                      <div className="space-y-6">
                        {emergencyCase.timeline.map((item: any, i: number) => (
                          <div key={i} className="flex">
@@ -375,11 +376,11 @@ function EmergencyCaseDetail({ emergencyCase, alerts, onBack }: { emergencyCase:
                    <div className="p-4 border-t border-base-border bg-base-bg">
                       <div className="flex space-x-2">
                         <input type="text" placeholder="e.g. Why is this case marked critical?" className="flex-1 bg-base-card border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent" />
-                        <button className="px-4 py-2 bg-base-accent text-base-bg text-sm font-bold uppercase rounded">Ask</button>
+                        <button className="press px-4 py-2 bg-base-accent text-base-bg text-sm font-bold uppercase rounded">Ask</button>
                       </div>
                       <div className="flex flex-wrap gap-2 mt-3">
-                        <button className="text-[10px] font-semibold text-base-muted bg-base-elevated px-2 py-1 rounded hover:text-base-text border border-base-border">What new connections were discovered?</button>
-                        <button className="text-[10px] font-semibold text-base-muted bg-base-elevated px-2 py-1 rounded hover:text-base-text border border-base-border">Show all cases connected to this vehicle.</button>
+                        <button className="press text-[10px] font-semibold text-base-muted bg-base-elevated px-2 py-1 rounded hover:text-base-text border border-base-border">What new connections were discovered?</button>
+                        <button className="press text-[10px] font-semibold text-base-muted bg-base-elevated px-2 py-1 rounded hover:text-base-text border border-base-border">Show all cases connected to this vehicle.</button>
                       </div>
                    </div>
                 </div>

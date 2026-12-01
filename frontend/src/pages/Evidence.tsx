@@ -64,7 +64,7 @@ export default function Evidence() {
         </button>
       </div>
 
-      <div className="flex-1 bg-base-bg border border-base-border rounded-lg overflow-hidden flex flex-col">
+      <div className="flex-1 bg-base-bg border border-base-border rounded overflow-hidden flex flex-col">
         <div className="p-4 border-b border-base-border bg-base-card">
           <div className="grid grid-cols-7 gap-4 text-xs text-base-muted">
             <div className="col-span-2">Record ID & Type</div>

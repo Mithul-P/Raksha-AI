@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useAuth } from '../contexts/AuthContext';
+import { API_BASE } from '../lib/api';
 import { 
   User, Shield, ShieldCheck, Mail, Phone, MapPin, Briefcase, 
   Clock, Key, Activity, Edit, Check, X, Camera, Lock, Eye, EyeOff
@@ -32,7 +33,7 @@ export default function Profile() {
 
   const fetchProfile = async () => {
     try {
-      const res = await fetch('/api/profile', {
+      const res = await fetch(API_BASE + '/api/profile', {
         headers: { 'Authorization': `Bearer ${getToken()}` }
       });
       if (res.ok) {
@@ -49,7 +50,7 @@ export default function Profile() {
 
   const fetchActivity = async () => {
     try {
-      const res = await fetch('/api/profile/activity', {
+      const res = await fetch(API_BASE + '/api/profile/activity', {
         headers: { 'Authorization': `Bearer ${getToken()}` }
       });
       if (res.ok) {
@@ -71,7 +72,7 @@ export default function Profile() {
     formData.append('photo', file);
 
     try {
-      const res = await fetch('/api/profile/photo', {
+      const res = await fetch(API_BASE + '/api/profile/photo', {
         method: 'POST',
         headers: { 'Authorization': `Bearer ${getToken()}` },
         body: formData
@@ -101,7 +102,7 @@ export default function Profile() {
     setMessage({ type: '', text: '' });
     
     try {
-      const res = await fetch('/api/profile', {
+      const res = await fetch(API_BASE + '/api/profile', {
         method: 'PATCH',
         headers: {
           'Content-Type': 'application/json',
@@ -139,7 +140,7 @@ export default function Profile() {
     }
 
     try {
-      const res = await fetch('/api/profile/change-password', {
+      const res = await fetch(API_BASE + '/api/profile/change-password', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -159,7 +160,7 @@ export default function Profile() {
         setMessage({ type: 'success', text: 'Password changed successfully.' });
         fetchActivity();
       } else {
-        setMessage({ type: 'error', text: data.error || 'Failed to change password.' });
+        setMessage({ type: 'error', text: data.detail || data.error || 'Failed to change password.' });
       }
     } catch (e) {
       setMessage({ type: 'error', text: 'An error occurred. Please try again.' });
@@ -171,7 +172,7 @@ export default function Profile() {
     setMessage({ type: '', text: '' });
     
     try {
-      const res = await fetch('/api/profile/mfa', {
+      const res = await fetch(API_BASE + '/api/profile/mfa', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -192,7 +193,7 @@ export default function Profile() {
         setMessage({ type: 'success', text: `MFA has been successfully ${mfaAction}d.` });
         fetchActivity();
       } else {
-        setMessage({ type: 'error', text: data.error || `Failed to ${mfaAction} MFA.` });
+        setMessage({ type: 'error', text: data.detail || data.error || `Failed to ${mfaAction} MFA.` });
       }
     } catch (e) {
       setMessage({ type: 'error', text: 'An error occurred. Please try again.' });
@@ -230,7 +231,7 @@ export default function Profile() {
         <div className="space-y-6">
           
           {/* Identity Card */}
-          <div className="bg-base-card border border-base-border rounded-lg overflow-hidden flex flex-col items-center p-6 text-center shadow-lg relative">
+          <div className="bg-base-card border border-base-border rounded overflow-hidden flex flex-col items-center p-6 text-center shadow-lg relative">
             <div className="absolute top-0 left-0 w-full h-1 bg-base-accent opacity-50"></div>
             <div className="absolute top-4 left-4">
               <Shield className="w-6 h-6 text-base-accent" />
@@ -284,7 +285,7 @@ export default function Profile() {
           </div>
 
           {/* Account Security Summary */}
-          <div className="bg-base-card border border-base-border rounded-lg p-5">
+          <div className="bg-base-card border border-base-border rounded p-5">
             <h3 className="text-sm font-bold text-base-text mb-4 uppercase tracking-wider flex items-center">
               <Lock className="w-4 h-4 mr-2 text-base-muted" /> Account Security
             </h3>
@@ -322,7 +323,7 @@ export default function Profile() {
           </div>
 
           {/* System Access & Permissions */}
-          <div className="bg-base-card border border-base-border rounded-lg p-5">
+          <div className="bg-base-card border border-base-border rounded p-5">
             <h3 className="text-sm font-bold text-base-text mb-4 uppercase tracking-wider flex items-center">
               <ShieldCheck className="w-4 h-4 mr-2 text-base-muted" /> System Access
             </h3>
@@ -351,7 +352,7 @@ export default function Profile() {
         {/* RIGHT COLUMN: Details & Editing */}
         <div className="lg:col-span-2 space-y-6">
           
-          <div className="bg-base-card border border-base-border rounded-lg overflow-hidden">
+          <div className="bg-base-card border border-base-border rounded overflow-hidden">
             <div className="p-4 border-b border-base-border bg-base-elevated flex justify-between items-center">
               <h3 className="text-sm font-bold text-base-text uppercase tracking-wider">Personnel Details</h3>
               {!isEditing ? (
@@ -372,7 +373,7 @@ export default function Profile() {
                   </button>
                   <button 
                     onClick={handleSaveClick}
-                    className="flex items-center space-x-1 px-3 py-1.5 bg-base-text hover:bg-white text-base-bg rounded text-xs font-bold transition-colors"
+                    className="flex items-center space-x-1 px-3 py-1.5 press bg-base-accent hover:brightness-110 text-base-on-accent rounded text-xs font-bold transition-colors"
                   >
                     <Check className="w-3.5 h-3.5" />
                     <span>Save Changes</span>
@@ -520,7 +521,7 @@ export default function Profile() {
           </div>
 
           {/* Assigned Cases */}
-          <div className="bg-base-card border border-base-border rounded-lg p-5">
+          <div className="bg-base-card border border-base-border rounded p-5">
             <h3 className="text-sm font-bold text-base-text mb-4 uppercase tracking-wider flex items-center">
               <Briefcase className="w-4 h-4 mr-2 text-base-muted" /> Assigned Cases
             </h3>
@@ -535,7 +536,7 @@ export default function Profile() {
           </div>
 
           {/* Profile Activity */}
-          <div className="bg-base-card border border-base-border rounded-lg p-5">
+          <div className="bg-base-card border border-base-border rounded p-5">
             <h3 className="text-sm font-bold text-base-text mb-4 uppercase tracking-wider flex items-center">
               <Activity className="w-4 h-4 mr-2 text-base-muted" /> Profile Activity
             </h3>
@@ -560,7 +561,7 @@ export default function Profile() {
       {/* Confirmation Modal */}
       {showConfirmModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-          <div className="bg-base-card border border-base-border rounded-lg max-w-md w-full shadow-2xl">
+          <div className="bg-base-card border border-base-border rounded max-w-md w-full shadow-2xl">
             <div className="p-4 border-b border-base-border bg-base-elevated flex justify-between items-center">
               <h3 className="text-sm font-bold text-base-text uppercase">Confirm Profile Update</h3>
               <button onClick={() => setShowConfirmModal(false)} className="text-base-muted hover:text-base-text">
@@ -578,7 +579,7 @@ export default function Profile() {
                 <button onClick={() => setShowConfirmModal(false)} className="px-4 py-2 bg-base-bg hover:bg-base-border border border-base-border rounded text-sm font-semibold text-base-text transition-colors">
                   Cancel
                 </button>
-                <button onClick={confirmUpdate} className="px-4 py-2 bg-base-text hover:bg-white text-base-bg rounded text-sm font-bold transition-colors">
+                <button onClick={confirmUpdate} className="px-4 py-2 press bg-base-accent hover:brightness-110 text-base-on-accent rounded text-sm font-bold transition-colors">
                   Confirm Update
                 </button>
               </div>
@@ -590,7 +591,7 @@ export default function Profile() {
       {/* Change Password Modal */}
       {showPasswordModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-          <div className="bg-base-card border border-base-border rounded-lg max-w-sm w-full shadow-2xl">
+          <div className="bg-base-card border border-base-border rounded max-w-sm w-full shadow-2xl">
             <div className="p-4 border-b border-base-border bg-base-elevated flex justify-between items-center">
               <h3 className="text-sm font-bold text-base-text uppercase">Change Password</h3>
               <button onClick={() => { setShowPasswordModal(false); setMessage({type:'', text:''}); }} className="text-base-muted hover:text-base-text">
@@ -648,7 +649,7 @@ export default function Profile() {
                 <button type="button" onClick={() => { setShowPasswordModal(false); setMessage({type:'', text:''}); }} className="px-4 py-2 bg-base-bg hover:bg-base-border border border-base-border rounded text-sm font-semibold text-base-text transition-colors">
                   Cancel
                 </button>
-                <button type="submit" className="px-4 py-2 bg-base-text hover:bg-white text-base-bg rounded text-sm font-bold transition-colors">
+                <button type="submit" className="px-4 py-2 press bg-base-accent hover:brightness-110 text-base-on-accent rounded text-sm font-bold transition-colors">
                   Update
                 </button>
               </div>
@@ -660,7 +661,7 @@ export default function Profile() {
       {/* MFA Modal */}
       {showMfaModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-          <div className="bg-base-card border border-base-border rounded-lg max-w-sm w-full shadow-2xl">
+          <div className="bg-base-card border border-base-border rounded max-w-sm w-full shadow-2xl">
             <div className="p-4 border-b border-base-border bg-base-elevated flex justify-between items-center">
               <h3 className="text-sm font-bold text-base-text uppercase">
                 {mfaAction === 'enable' ? 'Configure MFA' : 'Disable MFA'}
@@ -696,7 +697,7 @@ export default function Profile() {
                 <button type="button" onClick={() => { setShowMfaModal(false); setMessage({type:'', text:''}); }} className="px-4 py-2 bg-base-bg hover:bg-base-border border border-base-border rounded text-sm font-semibold text-base-text transition-colors">
                   Cancel
                 </button>
-                <button type="submit" className={`px-4 py-2 rounded text-sm font-bold transition-colors ${mfaAction === 'enable' ? 'bg-base-success hover:bg-base-success/80 text-white' : 'bg-base-critical hover:bg-base-critical/80 text-white'}`}>
+                <button type="submit" className={`px-4 py-2 rounded text-sm font-bold transition-colors ${mfaAction === 'enable' ? 'bg-base-success hover:bg-base-success/80 text-white' : 'bg-base-accent hover:brightness-110 text-base-on-accent'}`}>
                   {mfaAction === 'enable' ? 'Enable MFA' : 'Disable MFA'}
                 </button>
               </div>
