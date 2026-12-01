@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff, Shield, Network, AlertCircle, Loader2 } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
+import { API_BASE } from '../lib/api';
+import BrandMark from '../components/BrandMark';
 
 export default function Login() {
   const [step, setStep] = useState<'login' | 'mfa' | 'signup'>('login');
@@ -24,7 +26,16 @@ export default function Login() {
   const [mfaToken, setMfaToken] = useState('');
 
   const navigate = useNavigate();
-  const { login } = useAuth();
+  const { login, continueAsGuest } = useAuth();
+
+  const handleGuest = async () => {
+    setError('');
+    setIsLoading(true);
+    const ok = await continueAsGuest();
+    setIsLoading(false);
+    if (ok) navigate('/dashboard');
+    else setError('Guest access is not available right now.');
+  };
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -42,7 +53,7 @@ export default function Login() {
 
     setIsLoading(true);
     try {
-      const res = await fetch('/api/auth/login', {
+      const res = await fetch(API_BASE + '/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username: investigatorId, password })
@@ -50,7 +61,7 @@ export default function Login() {
       const data = await res.json();
 
       if (!res.ok) {
-        setError(data.error || 'Invalid Investigator ID or password.');
+        setError(data.detail || data.error || 'Invalid Investigator ID or password.');
       } else if (data.mfa_required) {
         setMfaToken(data.mfa_token);
         setStep('mfa');
@@ -77,7 +88,7 @@ export default function Login() {
 
     setIsLoading(true);
     try {
-      const res = await fetch('/api/auth/mfa/verify', {
+      const res = await fetch(API_BASE + '/api/auth/mfa/verify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ mfa_token: mfaToken, code: mfaCode })
@@ -85,7 +96,7 @@ export default function Login() {
       const data = await res.json();
 
       if (!res.ok) {
-        setError(data.error || 'Invalid verification code.');
+        setError(data.detail || data.error || 'Invalid verification code.');
       } else {
         login(data.token, data.user);
         navigate('/dashboard');
@@ -109,7 +120,7 @@ export default function Login() {
 
     setIsLoading(true);
     try {
-      const res = await fetch('/api/auth/signup', {
+      const res = await fetch(API_BASE + '/api/auth/signup', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -123,7 +134,7 @@ export default function Login() {
       const data = await res.json();
 
       if (!res.ok) {
-        setError(data.error || 'Failed to create account.');
+        setError(data.detail || data.error || 'Failed to create account.');
       } else {
         setSuccessMsg('Account created successfully! You can now sign in.');
         setStep('login');
@@ -138,19 +149,20 @@ export default function Login() {
   return (
     <div className="min-h-screen bg-base-bg flex flex-col md:flex-row text-base-text font-sans">
       {/* Left side: Branding & Network Viz */}
-      <div className="hidden md:flex md:w-1/2 lg:w-3/5 bg-base-sidebar relative flex-col justify-between p-12 overflow-hidden border-r border-base-border">
+      <div className="hidden md:flex md:w-1/2 lg:w-3/5 hero-wash relative flex-col justify-between p-12 overflow-hidden border-r border-base-border">
         <div className="relative z-10">
           <div className="flex items-center space-x-3 mb-6">
-            <Shield className="w-10 h-10 text-base-text" />
+            <BrandMark size={40} />
             <div>
-              <h1 className="text-2xl font-bold tracking-tight">CRIMINAL NETWORK INTELLIGENCE</h1>
-              <p className="text-sm font-semibold text-base-muted uppercase">AI-Powered Investigation Platform</p>
+              <h1 className="text-2xl font-bold tracking-tight">Raksha AI</h1>
+              <p className="font-mono text-xs tracking-wider text-base-muted uppercase">Criminal network intelligence</p>
             </div>
           </div>
         </div>
 
         <div className="relative z-10 mt-auto">
-          <h2 className="text-3xl font-bold mb-4">Secure Investigator Portal</h2>
+          <span className="ink-tag mb-4">Secure investigator portal</span>
+          <h2 className="text-3xl font-semibold tracking-tight mb-4 max-w-lg">Follow the people, phones and money across every case.</h2>
           <p className="text-base-muted max-w-md text-sm leading-relaxed mb-8">
             Advanced network analytics, entity resolution, and cross-case intelligence gathering module. 
             All access and investigative activities are strictly logged.
@@ -160,7 +172,7 @@ export default function Login() {
               <span className="w-2 h-2 rounded-full bg-base-success"></span>
               <span>System Operational</span>
             </div>
-            <div>Prototype v1.0</div>
+            <div className="font-mono">150 case graphs</div>
           </div>
         </div>
 
@@ -169,7 +181,7 @@ export default function Login() {
           <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.03)" strokeWidth="1" />
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="var(--dot)" strokeWidth="1" />
               </pattern>
               
               <style>
@@ -191,7 +203,7 @@ export default function Login() {
                     animation: float-node 20s infinite ease-in-out;
                   }
                   .anim-node-core {
-                    fill: #9ca3af;
+                    fill: var(--accent);
                     animation: pulse-node 4s infinite ease-in-out;
                   }
                   .n-1 { animation-delay: 0s; }
@@ -203,7 +215,7 @@ export default function Login() {
                   .n-7 { animation-delay: -2s; }
 
                   .anim-edge {
-                    stroke: #4b5563;
+                    stroke: var(--accent);
                     stroke-width: 1;
                     animation: line-pulse 8s infinite ease-in-out;
                   }
@@ -231,17 +243,17 @@ export default function Login() {
               {/* Nodes */}
               <g className="anim-node n-1" style={{ transformOrigin: '15% 20%' }}>
                 <circle cx="15%" cy="20%" r="6" className="anim-node-core" />
-                <circle cx="15%" cy="20%" r="14" fill="none" stroke="#4b5563" strokeWidth="1" strokeDasharray="4 2" />
+                <circle cx="15%" cy="20%" r="14" fill="none" stroke="var(--sand)" strokeWidth="1" strokeDasharray="4 2" />
               </g>
 
               <g className="anim-node n-2" style={{ transformOrigin: '35% 50%' }}>
                 <circle cx="35%" cy="50%" r="8" className="anim-node-core" />
-                <circle cx="35%" cy="50%" r="18" fill="none" stroke="#4b5563" strokeWidth="1" />
+                <circle cx="35%" cy="50%" r="18" fill="none" stroke="var(--sand)" strokeWidth="1" />
               </g>
 
               <g className="anim-node n-3" style={{ transformOrigin: '65% 35%' }}>
                 <circle cx="65%" cy="35%" r="7" className="anim-node-core" />
-                <circle cx="65%" cy="35%" r="16" fill="none" stroke="#4b5563" strokeWidth="1" strokeDasharray="2 4" />
+                <circle cx="65%" cy="35%" r="16" fill="none" stroke="var(--sand)" strokeWidth="1" strokeDasharray="2 4" />
               </g>
 
               <g className="anim-node n-4" style={{ transformOrigin: '85% 70%' }}>
@@ -250,7 +262,7 @@ export default function Login() {
 
               <g className="anim-node n-5" style={{ transformOrigin: '50% 85%' }}>
                 <circle cx="50%" cy="85%" r="9" className="anim-node-core" />
-                <circle cx="50%" cy="85%" r="22" fill="none" stroke="#4b5563" strokeWidth="0.5" />
+                <circle cx="50%" cy="85%" r="22" fill="none" stroke="var(--sand)" strokeWidth="0.5" />
               </g>
 
               <g className="anim-node n-6" style={{ transformOrigin: '10% 65%' }}>
@@ -270,19 +282,17 @@ export default function Login() {
         <div className="w-full max-w-md">
           {/* Mobile branding */}
           <div className="md:hidden flex flex-col items-center mb-10 text-center">
-            <Shield className="w-12 h-12 text-base-text mb-4" />
-            <h1 className="text-xl font-bold tracking-tight">CRIMINAL NETWORK INTELLIGENCE</h1>
+            <div className="mb-4"><BrandMark size={44} /></div>
+            <h1 className="text-xl font-bold tracking-tight">Raksha AI</h1>
             <p className="text-xs font-semibold text-base-muted uppercase mt-1">AI-Powered Investigation Platform</p>
           </div>
 
-          <div className="bg-base-card border border-base-border rounded-xl p-8 shadow-2xl relative overflow-hidden">
-            {/* Top accent line */}
-            <div className="absolute top-0 left-0 right-0 h-1 bg-base-accent opacity-50"></div>
+          <div className="bg-base-card border border-base-border rounded p-8 relative overflow-hidden animate-rise">
             
             {step === 'login' ? (
               <form onSubmit={handleLogin} className="space-y-6">
                 {successMsg && (
-                  <div className="bg-base-success/10 border border-base-success/50 text-base-success text-sm rounded-md p-3">
+                  <div className="bg-base-success/10 border border-base-success/50 text-base-success text-sm rounded p-3">
                     {successMsg}
                   </div>
                 )}
@@ -296,7 +306,7 @@ export default function Login() {
                     value={investigatorId}
                     onChange={(e) => setInvestigatorId(e.target.value)}
                     placeholder="Enter Investigator ID or Email"
-                    className="w-full bg-base-bg border border-base-border rounded-md px-4 py-3 text-sm text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors"
+                    className="w-full bg-base-bg border border-base-border rounded px-4 py-3 text-sm text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors"
                     disabled={isLoading}
                   />
                 </div>
@@ -312,7 +322,7 @@ export default function Login() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                       placeholder="Enter password"
-                      className="w-full bg-base-bg border border-base-border rounded-md px-4 py-3 text-sm text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors pr-12"
+                      className="w-full bg-base-bg border border-base-border rounded px-4 py-3 text-sm text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors pr-12"
                       disabled={isLoading}
                     />
                     <button
@@ -326,7 +336,7 @@ export default function Login() {
                 </div>
 
                 {error && (
-                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded-md p-3 flex items-start space-x-2">
+                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded p-3 flex items-start space-x-2">
                     <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                     <span>{error}</span>
                   </div>
@@ -345,9 +355,18 @@ export default function Login() {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-base-text text-base-bg hover:bg-white font-semibold py-3 px-4 rounded-md transition-colors flex justify-center items-center"
+                  className="press w-full bg-base-accent text-base-on-accent hover:brightness-110 font-semibold py-3 px-4 rounded transition-colors flex justify-center items-center"
                 >
-                  {isLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : 'SIGN IN'}
+                  {isLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : 'Sign in'}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleGuest}
+                  disabled={isLoading}
+                  className="press w-full border border-base-border-strong hover:border-base-accent text-base-text font-semibold py-3 px-4 rounded transition-colors"
+                >
+                  Explore the demo as a guest
                 </button>
 
                 <div className="mt-6 pt-6 border-t border-base-border text-center">
@@ -374,13 +393,13 @@ export default function Login() {
                     value={mfaCode}
                     onChange={(e) => setMfaCode(e.target.value.replace(/[^0-9]/g, ''))}
                     placeholder="_ _ _ _ _ _"
-                    className="w-full bg-base-bg border border-base-border rounded-md px-4 py-4 text-center tracking-[0.5em] text-xl font-bold text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors"
+                    className="w-full bg-base-bg border border-base-border rounded px-4 py-4 text-center tracking-[0.5em] text-xl font-bold text-base-text focus:outline-none focus:border-base-accent focus:ring-1 focus:ring-base-accent transition-colors"
                     disabled={isLoading}
                   />
                 </div>
 
                 {error && (
-                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded-md p-3 flex items-start space-x-2">
+                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded p-3 flex items-start space-x-2">
                     <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                     <span>{error}</span>
                   </div>
@@ -389,7 +408,7 @@ export default function Login() {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-base-text text-base-bg hover:bg-white font-semibold py-3 px-4 rounded-md transition-colors flex justify-center items-center"
+                  className="press w-full bg-base-accent text-base-on-accent hover:brightness-110 font-semibold py-3 px-4 rounded transition-colors flex justify-center items-center"
                 >
                   {isLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : 'VERIFY'}
                 </button>
@@ -417,7 +436,7 @@ export default function Login() {
                     value={signupData.fullName}
                     onChange={(e) => setSignupData({...signupData, fullName: e.target.value})}
                     placeholder="Inspector John Doe"
-                    className="w-full bg-base-bg border border-base-border rounded-md px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
+                    className="w-full bg-base-bg border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
                     disabled={isLoading}
                   />
                 </div>
@@ -430,7 +449,7 @@ export default function Login() {
                     value={signupData.username}
                     onChange={(e) => setSignupData({...signupData, username: e.target.value})}
                     placeholder="INV-XXXX or email"
-                    className="w-full bg-base-bg border border-base-border rounded-md px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
+                    className="w-full bg-base-bg border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
                     disabled={isLoading}
                   />
                 </div>
@@ -444,7 +463,7 @@ export default function Login() {
                       value={signupData.password}
                       onChange={(e) => setSignupData({...signupData, password: e.target.value})}
                       placeholder="••••••••"
-                      className="w-full bg-base-bg border border-base-border rounded-md px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent pr-10"
+                      className="w-full bg-base-bg border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent pr-10"
                       disabled={isLoading}
                     />
                     <button
@@ -463,7 +482,7 @@ export default function Login() {
                     <select
                       value={signupData.rank}
                       onChange={(e) => setSignupData({...signupData, rank: e.target.value})}
-                      className="w-full bg-base-bg border border-base-border rounded-md px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
+                      className="w-full bg-base-bg border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
                       disabled={isLoading}
                     >
                       <option>Constable</option>
@@ -479,14 +498,14 @@ export default function Login() {
                       type="text"
                       value={signupData.department}
                       onChange={(e) => setSignupData({...signupData, department: e.target.value})}
-                      className="w-full bg-base-bg border border-base-border rounded-md px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
+                      className="w-full bg-base-bg border border-base-border rounded px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent"
                       disabled={isLoading}
                     />
                   </div>
                 </div>
 
                 {error && (
-                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded-md p-3 flex items-start space-x-2 mt-4">
+                  <div className="bg-base-critical/10 border border-base-critical/50 text-base-critical text-sm rounded p-3 flex items-start space-x-2 mt-4">
                     <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
                     <span>{error}</span>
                   </div>
@@ -495,7 +514,7 @@ export default function Login() {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-base-text text-base-bg hover:bg-white font-semibold py-3 px-4 rounded-md transition-colors flex justify-center items-center mt-6"
+                  className="press w-full bg-base-accent text-base-on-accent hover:brightness-110 font-semibold py-3 px-4 rounded transition-colors flex justify-center items-center mt-6"
                 >
                   {isLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : 'SUBMIT APPLICATION'}
                 </button>

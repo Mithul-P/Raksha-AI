@@ -15,6 +15,8 @@ Run with:  uvicorn demo_app:app --reload
 Then open: http://127.0.0.1:8000
 """
 
+import os
+
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
@@ -29,19 +31,35 @@ from knowledge_graph import get_backend_status
 from file_ingest import UnsupportedFileType, SUPPORTED_EXTENSIONS
 from graph_analytics import compute_case_analytics
 from evidence_ledger import ledger, sha256_text, sha256_bytes
+from auth_api import router as auth_router
 
 app = FastAPI(title="RAKSHA AI - Case-Isolated Pipeline")
 
+# CORS_ORIGINS: comma-separated list of allowed frontends (e.g. your Vercel URL).
+# Left unset, any origin may call the API, which is fine for local dev and
+# for this public demo since auth uses bearer tokens, not cookies.
+_origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=_origins or ["*"],
+    allow_origin_regex=os.getenv("CORS_ORIGIN_REGEX") or None,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.include_router(auth_router)
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok", "cases": len(store.cases)}
 
 # Build every case's graph ONCE at startup from dataset_v2, so there's
 # something to look at immediately when the frontend loads.
 store = CaseGraphStore()
+
+if os.getenv("DEMO_SEED_EVIDENCE", "false").lower() in ("1", "true", "yes"):
+    from seed_demo import seed
+    print(f"[demo] seeded {seed(store)} evidence items onto the integrity ledger")
 
 
 def _case_or_404(case_id: str):
@@ -438,10 +456,12 @@ def get_case_patterns(case_id: str):
     cross_links = store.links_for_case(case_id)
 
     patterns = list(analytics["patterns"])
-    for link in cross_links:
+    for n, link in enumerate(cross_links, start=1):
         other_case = link.case_b if link.case_a == case_id else link.case_a
         patterns.append({
-            "id": f"PATTERN-CROSSCASE-{link.case_a}-{link.case_b}-{link.link_type}",
+            # Two cases can share several people/phones of the same type, so
+            # the running number keeps each pattern id unique.
+            "id": f"PATTERN-CROSSCASE-{link.case_a}-{link.case_b}-{link.link_type}-{n}",
             "type": "Cross-case entity connection",
             "severity": "high" if link.confidence >= 0.9 else "medium",
             "entities": [link.shared_value],

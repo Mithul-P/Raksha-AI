@@ -33,7 +33,7 @@ export default function Patterns() {
     <div className="h-full flex flex-col space-y-6 overflow-hidden">
       <div className="flex items-center justify-between border-b border-base-border pb-4">
         <div>
-          <h2 className="text-xl font-black text-base-text uppercase tracking-widest">Pattern Analysis</h2>
+          <h2 className="text-xl font-semibold text-base-text uppercase tracking-widest">Pattern Analysis</h2>
           <p className="text-sm text-base-muted mt-1">{selectedCase?.case_id} — real high-connectivity hubs (networkx degree centrality) + real cross-case links</p>
         </div>
       </div>
@@ -46,7 +46,7 @@ export default function Patterns() {
       <div className="flex-1 overflow-auto grid grid-cols-1 md:grid-cols-2 gap-6 pb-6">
         {patterns.map((pattern) => (
           <div key={pattern.id} className="bg-base-bg border border-base-border rounded flex flex-col shadow-sm">
-            <div className={`p-4 border-t-4 ${pattern.severity === 'high' ? 'border-t-base-critical' : 'border-t-base-warning'} bg-base-card border-b border-base-border flex justify-between items-center`}>
+            <div className={`p-4 ${pattern.severity === 'high' ? '' : ''} bg-base-card border-b border-base-border flex justify-between items-center`}>
               <div className="flex items-center space-x-3">
                 <Activity className={`w-5 h-5 ${pattern.severity === 'high' ? 'text-base-critical' : 'text-base-warning'}`} />
                 <div>
@@ -63,17 +63,17 @@ export default function Patterns() {
               <div className="flex justify-between items-center bg-base-elevated p-3 rounded border border-base-border">
                 <div className="text-center px-3">
                   <p className="text-[10px] text-base-muted uppercase font-bold mb-1">Entities</p>
-                  <p className="text-lg font-black text-base-text">{pattern.entities.length}</p>
+                  <p className="text-lg font-semibold text-base-text">{pattern.entities.length}</p>
                 </div>
                 {pattern.connections !== undefined && (
                   <div className="text-center px-3 border-l border-base-border">
                     <p className="text-[10px] text-base-muted uppercase font-bold mb-1">Connections</p>
-                    <p className="text-lg font-black text-base-text">{pattern.connections}</p>
+                    <p className="text-lg font-semibold text-base-text">{pattern.connections}</p>
                   </div>
                 )}
                 <div className="text-center px-3 border-l border-base-border">
                   <p className="text-[10px] text-base-muted uppercase font-bold mb-1">Confidence</p>
-                  <p className={`text-lg font-black ${pattern.confidence > 90 ? 'text-base-success' : 'text-base-warning'}`}>{pattern.confidence}%</p>
+                  <p className={`text-lg font-semibold ${pattern.confidence > 90 ? 'text-base-success' : 'text-base-warning'}`}>{pattern.confidence}%</p>
                 </div>
               </div>
 
@@ -108,7 +108,7 @@ export default function Patterns() {
             <div className="p-4 border-t border-base-border bg-base-card">
               <button
                 onClick={() => setSelectedPattern(pattern)}
-                className="w-full py-3 bg-base-critical hover:bg-red-600 text-white text-sm font-bold tracking-widest uppercase rounded transition-colors flex items-center justify-center space-x-2 shadow-sm"
+                className="w-full py-3 bg-base-accent hover:brightness-110 text-base-on-accent text-sm font-bold tracking-widest uppercase rounded transition-colors flex items-center justify-center space-x-2 shadow-sm"
               >
                 <ShieldAlert className="w-4 h-4" />
                 <span>View Full Context</span>
@@ -134,14 +134,14 @@ function PatternDetail({ pattern, analytics, onBack }: { pattern: AnalyticsPatte
             <span className="text-sm font-semibold uppercase tracking-widest">Back</span>
           </button>
           <div className="h-5 w-px bg-base-border"></div>
-          <h2 className="text-lg font-black text-base-text uppercase tracking-widest flex items-center">
+          <h2 className="text-lg font-semibold text-base-text uppercase tracking-widest flex items-center">
             <Activity className="w-5 h-5 text-base-critical mr-2" />
             {pattern.id} — {pattern.type}
           </h2>
         </div>
         <button
           onClick={() => navigate('/report')}
-          className="px-3 py-1.5 bg-base-critical text-white hover:bg-red-600 text-xs font-bold rounded uppercase shadow-sm flex items-center space-x-2"
+          className="px-3 py-1.5 bg-base-accent text-base-on-accent hover:brightness-110 text-xs font-bold rounded uppercase shadow-sm flex items-center space-x-2"
         >
           <FileText className="w-4 h-4" /> <span>Generate Report</span>
         </button>
@@ -149,7 +149,7 @@ function PatternDetail({ pattern, analytics, onBack }: { pattern: AnalyticsPatte
 
       <div className="flex-1 overflow-y-auto mt-4 space-y-6 max-w-3xl">
         <section className="bg-base-card border border-base-border rounded p-4">
-          <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-4 border-b border-base-border pb-2">Pattern Summary</h3>
+          <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-4 border-b border-base-border pb-2">Pattern Summary</h3>
           <div className="space-y-3 text-sm">
             <div className="flex justify-between"><span className="text-base-muted">Confidence:</span> <span className="font-bold text-base-success">{pattern.confidence}%</span></div>
             <div className="flex justify-between"><span className="text-base-muted">Severity:</span> <span className="font-bold text-base-critical uppercase">{pattern.severity}</span></div>
@@ -161,13 +161,13 @@ function PatternDetail({ pattern, analytics, onBack }: { pattern: AnalyticsPatte
         </section>
 
         <section className="bg-base-card border border-base-border rounded p-4">
-          <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2">Observation</h3>
+          <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2">Observation</h3>
           <p className="text-sm text-base-text leading-relaxed">{pattern.observation}</p>
         </section>
 
         {actor && (
           <section className="bg-base-card border border-base-border rounded p-4">
-            <h3 className="text-xs font-black text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2">Real Centrality Metrics (networkx)</h3>
+            <h3 className="text-xs font-semibold text-base-text uppercase tracking-widest mb-3 border-b border-base-border pb-2">Real Centrality Metrics (networkx)</h3>
             <div className="grid grid-cols-3 gap-3 text-sm">
               <div className="bg-base-elevated p-3 rounded">
                 <p className="text-base-muted uppercase font-bold text-[10px]">Degree centrality</p>

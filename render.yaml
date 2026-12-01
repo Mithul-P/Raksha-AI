@@ -1,0 +1,39 @@
+# Render Blueprint for the Raksha AI API (FastAPI + per-case knowledge graphs).
+# The React frontend is deployed separately on Vercel (see README > Deployment).
+services:
+  - type: web
+    name: raksha-ai-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: raksha_ai_demo
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn demo_app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      # Public demo: visitors are signed in automatically as a Guest
+      - key: DEMO_LOGIN_ENABLED
+        value: "true"
+      # Adds a few evidence items through the real pipeline at start-up so the
+      # integrity ledger isn't empty. The free plan sleeps when idle and
+      # everything in memory resets when it wakes.
+      - key: DEMO_SEED_EVIDENCE
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      # Optional: a Gemini key for AI-written summaries (rule-based fallback otherwise)
+      - key: GEMINI_API_KEY
+        sync: false
+      # Optional: a hosted Neo4j (e.g. AuraDB Free). Without it the API uses
+      # its in-memory graph, which is what the demo needs.
+      - key: NEO4J_URI
+        value: bolt://localhost:7687
+      # Your Vercel production URL, e.g. https://raksha-ai.vercel.app
+      - key: CORS_ORIGINS
+        sync: false
+      # Vercel production and preview URLs for the raksha-ai project
+      - key: CORS_ORIGIN_REGEX
+        value: https://raksha-ai[a-z0-9-]*\.vercel\.app

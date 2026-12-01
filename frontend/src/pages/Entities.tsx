@@ -36,7 +36,7 @@ export default function Entities() {
 
   return (
     <div className="flex h-full space-x-6">
-      <div className={`flex-1 flex flex-col bg-base-bg border border-base-border rounded-lg overflow-hidden transition-all ${selectedEntity ? 'w-2/3' : 'w-full'}`}>
+      <div className={`flex-1 flex flex-col bg-base-bg border border-base-border rounded overflow-hidden transition-all ${selectedEntity ? 'w-2/3' : 'w-full'}`}>
         <div className="p-4 border-b border-base-border bg-base-card flex items-center justify-between">
           <div>
             <h2 className="text-sm font-semibold text-base-muted">Entity Intelligence</h2>
@@ -50,7 +50,7 @@ export default function Entities() {
                 value={search}
                 onChange={e => setSearch(e.target.value)}
                 placeholder="SEARCH ENTITIES..."
-                className="bg-base-card border border-base-border text-sm text-base-text rounded-sm pl-7 pr-3 py-1.5 focus:outline-none focus:border-base-critical tracking-widest"
+                className="bg-base-card border border-base-border text-sm text-base-text rounded-sm pl-7 pr-3 py-1.5 focus:outline-none focus:border-base-accent tracking-widest"
               />
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Entities() {
                   >
                     <td className="py-3 text-xs text-base-text font-medium">{entity.name}</td>
                     <td className="py-3">
-                      <span className="text-[9px] font-bold tracking-widest px-2 py-0.5 rounded-sm bg-base-critical/20 text-base-critical">
+                      <span className="text-[9px] font-bold tracking-widest px-2 py-0.5 rounded-sm bg-base-accent/15 text-base-accent">
                         {entity.type}
                       </span>
                     </td>
@@ -95,7 +95,7 @@ export default function Entities() {
       </div>
 
       {selectedEntity && (
-        <div className="w-1/3 bg-base-bg border border-base-border rounded-lg overflow-y-auto flex flex-col">
+        <div className="w-1/3 bg-base-bg border border-base-border rounded overflow-y-auto flex flex-col">
           <div className="p-6 border-b border-base-border bg-base-card relative">
             <button onClick={() => setSelectedEntity(null)} className="absolute top-4 right-4 text-base-muted hover:text-base-text text-[9px] font-bold">CLOSE ✕</button>
             <h2 className="text-sm font-semibold text-base-muted mb-4 border-b border-base-border pb-2">Entity Insight</h2>
@@ -142,7 +142,7 @@ export default function Entities() {
                   <h3 className="text-sm font-semibold text-base-muted mb-3 border-b border-base-border pb-2">Prior Records ({detail.prior_records?.length || 0})</h3>
                   <div className="space-y-2">
                     {(detail.prior_records || []).map((rec: any, i: number) => (
-                      <div key={i} className="p-2 bg-base-card border-l-2 border-base-critical flex justify-between items-center">
+                      <div key={i} className="p-2 bg-base-card border border-base-critical flex justify-between items-center">
                         <span className="text-sm font-semibold text-base-text">{rec.case_id}</span>
                         <span className="text-sm text-base-critical">{rec.relationship}</span>
                       </div>
@@ -170,7 +170,7 @@ export default function Entities() {
                       {detail.cross_case_links.map((l: any, i: number) => {
                         const other = l.case_a === selectedCaseId ? l.case_b : l.case_a;
                         return (
-                          <div key={i} className="p-2 bg-base-critical/10 border-l-2 border-base-critical">
+                          <div key={i} className="p-2 bg-base-critical/10 border border-base-critical">
                             <div className="text-sm font-semibold text-base-text">{l.link_type.replace(/_/g, ' ')}: {l.shared_value}</div>
                             <div className="text-xs text-base-muted">Also in case {other} ({Math.round(l.confidence * 100)}%)</div>
                           </div>

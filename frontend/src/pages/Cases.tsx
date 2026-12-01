@@ -103,7 +103,7 @@ export default function Cases() {
         </div>
         <button
           onClick={() => setShowNewCaseModal(true)}
-          className="px-4 py-2 bg-base-critical hover:bg-base-critical/80 text-white rounded-sm text-sm font-bold transition-colors flex items-center space-x-2"
+          className="px-4 py-2 bg-base-accent hover:brightness-110 text-base-on-accent rounded-sm text-sm font-bold transition-colors flex items-center space-x-2"
         >
           <Plus className="w-4 h-4" />
           <span>Create New Case</span>
@@ -112,7 +112,7 @@ export default function Cases() {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="md:col-span-2 space-y-6">
-          <div className="bg-base-card border border-base-border rounded-lg p-6">
+          <div className="bg-base-card border border-base-border rounded p-6">
             <h3 className="text-sm font-semibold text-base-muted mb-4 border-b border-base-border pb-2">
               Upload Evidence {selectedCase ? `to ${selectedCase.case_id}` : ''}
             </h3>
@@ -127,7 +127,7 @@ export default function Cases() {
                 <select
                   value={sourceType}
                   onChange={(e) => setSourceType(e.target.value)}
-                  className="w-full bg-base-card border border-base-border rounded-sm px-4 py-2.5 text-xs text-base-text focus:outline-none focus:border-base-critical"
+                  className="w-full bg-base-card border border-base-border rounded-sm px-4 py-2.5 text-xs text-base-text focus:outline-none focus:border-base-accent"
                 >
                   {SOURCE_TYPES.map(t => <option key={t.value} value={t.value}>{t.label}</option>)}
                 </select>
@@ -139,7 +139,7 @@ export default function Cases() {
                   onDragOver={handleDragOver}
                   onDragLeave={handleDragLeave}
                   onDrop={handleDrop}
-                  className={`border border-dashed rounded-lg p-8 text-center transition-colors bg-base-card ${isDragActive ? 'border-base-critical bg-base-elevated' : 'border-base-border hover:border-white/40'}`}
+                  className={`border border-dashed rounded p-8 text-center transition-colors bg-base-card ${isDragActive ? 'border-base-accent bg-base-elevated' : 'border-base-border hover:border-white/40'}`}
                 >
                   <input type="file" id="file-upload" className="hidden" onChange={handleFileChange} />
                   <label htmlFor="file-upload" className="cursor-pointer flex flex-col items-center">
@@ -154,7 +154,7 @@ export default function Cases() {
                 <button
                   onClick={handleUpload}
                   disabled={!file || !selectedCaseId || uploadState === 'uploading'}
-                  className="w-full py-2.5 bg-base-critical hover:bg-base-critical/80 disabled:bg-base-card disabled:text-base-muted text-base-text rounded-sm text-sm font-bold transition-colors flex justify-center items-center space-x-2"
+                  className="w-full py-2.5 bg-base-accent hover:brightness-110 disabled:bg-base-elevated disabled:text-base-muted disabled:hover:brightness-100 text-base-on-accent rounded-sm text-sm font-bold transition-colors flex justify-center items-center space-x-2"
                 >
                   {uploadState === 'idle' ? (
                     <><Database className="w-4 h-4" /><span>Process Evidence</span></>
@@ -177,7 +177,7 @@ export default function Cases() {
           )}
 
           {uploadState === 'completed' && result && (
-            <div className="bg-base-bg border border-base-border rounded-lg p-6">
+            <div className="bg-base-bg border border-base-border rounded p-6">
               <div className="flex items-center space-x-2 mb-2">
                 <CheckCircle className="w-4 h-4 text-base-success" />
                 <h4 className="text-sm font-bold text-base-success">Processing Success</h4>
@@ -200,7 +200,7 @@ export default function Cases() {
             </div>
           )}
 
-          <div className="bg-base-card border border-base-border rounded-lg p-6 flex flex-col">
+          <div className="bg-base-card border border-base-border rounded p-6 flex flex-col">
             <div className="flex items-center space-x-2 mb-3 text-base-critical">
               <Shield className="w-4 h-4" />
               <h3 className="text-sm font-bold">Preprocessing &amp; Integrity Pipeline</h3>
@@ -215,14 +215,14 @@ export default function Cases() {
         </div>
 
         <div className="space-y-6">
-          <div className="bg-base-card border border-base-border rounded-lg p-6">
+          <div className="bg-base-card border border-base-border rounded p-6">
             <h3 className="text-sm font-semibold text-base-muted mb-4 border-b border-base-border pb-2">All Cases ({cases.length})</h3>
             <div className="space-y-3 max-h-[600px] overflow-y-auto">
               {cases.map(c => (
                 <div
                   key={c.case_id}
                   onClick={() => selectCase(c.case_id)}
-                  className={`p-3 bg-base-card border-l-2 cursor-pointer transition-colors ${c.case_id === selectedCaseId ? 'border-base-critical bg-base-elevated' : 'border-base-border hover:bg-base-elevated'}`}
+                  className={`p-3 bg-base-card border cursor-pointer transition-colors ${c.case_id === selectedCaseId ? 'border-base-critical bg-base-elevated' : 'border-base-border hover:bg-base-elevated'}`}
                 >
                   <div className="flex justify-between items-start mb-1">
                     <span className="text-sm font-bold text-base-text">{c.case_id}</span>
@@ -245,7 +245,7 @@ export default function Cases() {
 
       {showNewCaseModal && (
         <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50" onClick={() => setShowNewCaseModal(false)}>
-          <div className="bg-base-card border border-base-border rounded-lg p-6 w-full max-w-md" onClick={e => e.stopPropagation()}>
+          <div className="bg-base-card border border-base-border rounded p-6 w-full max-w-md" onClick={e => e.stopPropagation()}>
             <div className="flex justify-between items-center mb-4">
               <h3 className="text-sm font-bold text-base-text">Create New Case</h3>
               <button onClick={() => setShowNewCaseModal(false)} className="text-base-muted hover:text-base-text"><X className="w-4 h-4" /></button>
@@ -253,19 +253,19 @@ export default function Cases() {
             <div className="space-y-3">
               <div>
                 <label className="block text-xs font-semibold text-base-muted mb-1">Title</label>
-                <input value={newTitle} onChange={e => setNewTitle(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-critical" placeholder="e.g. Suspected extortion near Marina Beach" />
+                <input value={newTitle} onChange={e => setNewTitle(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent" placeholder="e.g. Suspected extortion near Marina Beach" />
               </div>
               <div>
                 <label className="block text-xs font-semibold text-base-muted mb-1">Description</label>
-                <textarea value={newDesc} onChange={e => setNewDesc(e.target.value)} rows={3} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-critical" />
+                <textarea value={newDesc} onChange={e => setNewDesc(e.target.value)} rows={3} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent" />
               </div>
               <div>
                 <label className="block text-xs font-semibold text-base-muted mb-1">Police Station</label>
-                <input value={newStation} onChange={e => setNewStation(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-critical" />
+                <input value={newStation} onChange={e => setNewStation(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent" />
               </div>
               <div>
                 <label className="block text-xs font-semibold text-base-muted mb-1">Incident Type</label>
-                <input value={newIncidentType} onChange={e => setNewIncidentType(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-critical" placeholder="e.g. Extortion, Robbery" />
+                <input value={newIncidentType} onChange={e => setNewIncidentType(e.target.value)} className="w-full bg-base-bg border border-base-border rounded-sm px-3 py-2 text-sm text-base-text focus:outline-none focus:border-base-accent" placeholder="e.g. Extortion, Robbery" />
               </div>
             </div>
             <div className="flex justify-end space-x-2 mt-4">
@@ -273,7 +273,7 @@ export default function Cases() {
               <button
                 onClick={handleCreateCase}
                 disabled={!newTitle.trim() || creating}
-                className="px-4 py-2 bg-base-critical hover:bg-base-critical/80 disabled:opacity-50 text-white rounded-sm text-sm font-bold transition-colors flex items-center space-x-2"
+                className="px-4 py-2 bg-base-accent hover:brightness-110 disabled:opacity-50 text-base-on-accent rounded-sm text-sm font-bold transition-colors flex items-center space-x-2"
               >
                 {creating && <Loader2 className="w-4 h-4 animate-spin" />}
                 <span>Create Case</span>

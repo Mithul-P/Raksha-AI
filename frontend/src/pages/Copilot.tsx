@@ -61,7 +61,7 @@ export default function Copilot() {
   };
 
   return (
-    <div className="flex flex-col h-full max-w-4xl mx-auto bg-base-bg border border-base-border rounded-lg overflow-hidden relative">
+    <div className="flex flex-col h-full max-w-4xl mx-auto bg-base-bg border border-base-border rounded overflow-hidden relative">
       <div className="px-6 py-4 border-b border-base-border flex items-center space-x-3 bg-base-card">
         <div className="p-2 bg-base-critical/20 text-base-critical rounded-sm border border-base-critical/50">
           <ShieldAlert className="w-5 h-5" />
@@ -127,7 +127,7 @@ export default function Copilot() {
             onKeyDown={(e) => e.key === 'Enter' && handleSend()}
             disabled={!selectedCaseId}
             placeholder={selectedCaseId ? "QUERY THIS CASE'S GRAPH..." : "SELECT A CASE FIRST..."}
-            className="w-full bg-base-card border border-base-border text-sm font-semibold text-base-text rounded-sm pl-4 pr-12 py-3 focus:outline-none focus:border-base-critical transition-all placeholder:text-base-muted disabled:opacity-50"
+            className="w-full bg-base-card border border-base-border text-sm font-semibold text-base-text rounded-sm pl-4 pr-12 py-3 focus:outline-none focus:border-base-accent transition-all placeholder:text-base-muted disabled:opacity-50"
           />
           <button 
             onClick={handleSend}
